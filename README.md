@@ -18,7 +18,7 @@ A run with the default input (BMW, detail mode) on 16 November 2026 returned 24 
 
 The market median compares each car with other Otomoto listings of the same model, one model year either side, and within 30,000 km when at least 5 such cars are for sale. With fewer than 5 comparable cars the market columns stay empty rather than guess; in this run 20 of the 24 cars had a market price. The comparison listings are looked up for you and are not charged.
 
-The `belowMarket` flag marks a car whose price is under that median. Here is one of the rows above as it appears in the dataset:
+The `belowMarket` flag marks a car whose price is under that median. `bargainEligible` says whether the price is a plausible deal: a car 40% or more under the median is a `marketOutlier` and is not eligible, because it is usually damaged, mispriced or a different generation. Here is one of the rows above as it appears in the dataset:
 
 ```json
 {
@@ -32,11 +32,31 @@ The `belowMarket` flag marks a car whose price is under that median. Here is one
   "city": "Poznań",
   "marketMedianPrice": 83900,
   "priceVsMarketPct": -9.4,
-  "belowMarket": true
+  "belowMarket": true,
+  "bargainEligible": true
 }
 ```
 
-Turn on `onlyBelowMarket` and the run returns only cars with a market median whose price is under it — the deals, not the full search. You pay only for the rows returned.
+A deeply discounted car carries both `belowMarket: true` and `marketOutlier: true`, but not `bargainEligible`. Here is a real Seria 3 from our saved search, priced 49% under its cohort:
+
+```json
+{
+  "title": "BMW Seria 3 330i M Sport sport",
+  "priceAmount": 33970,
+  "priceCurrency": "PLN",
+  "model": "Seria 3",
+  "year": 2020,
+  "mileageKm": 69638,
+  "marketMedianPrice": 66700,
+  "priceVsMarketPct": -49.07,
+  "marketCohortCount": 7,
+  "marketOutlier": true,
+  "belowMarket": true,
+  "bargainEligible": false
+}
+```
+
+Turn on `onlyBelowMarket` and the run returns only cars that are both under their median and eligible bargains — the deals, not the full search and not the outliers. You pay only for the rows returned.
 
 Set `priceDroppedOnly` on a daily task and each run returns only cars that actually got cheaper. In a two-run sample, an offer first seen at 87,900 PLN came back the next day at 83,900 PLN with `previousPrice: 87900`, `priceChange: -4000`, `priceChangePct: -4.55` and `daysTracked: 1`. A car we have tracked in an earlier run is also checked against our earliest price for it, so one that never got cheaper is not sent as a false alert just because it is new to your account. The run status records how many cars were checked and how many had no price cut.
 
@@ -161,6 +181,16 @@ And a BMW from our saved daily history on the run whose first-sighting day we co
 
 Every row also carries the listing URL, Otomoto's own price rating (below, in or above market), the photos, the full description and the equipment list. When the seller publishes them, you also get the VIN and the CEPiK history: first registration, number of owners, and the accident-free and service-record flags.
 
+Every row also carries `sourceUrl`, the exact Otomoto search, offer or dealer page it was read from, and `pageIndex`, the results page number. A run that mixes several pasted URLs stays traceable back to each input, so a dealer can tell which search or inventory page a rival's car came from. Here is a BMW from a real search:
+
+```json
+{
+  "title": "BMW Seria 4 430i GPF xDrive M Sport",
+  "sourceUrl": "https://www.otomoto.pl/osobowe/bmw",
+  "pageIndex": 1
+}
+```
+
 Detail mode also reports whether Otomoto's CEPiK vehicle-history check is verified. `verifiedCar: true` means the car has a verified history record — a useful trust signal when you compare a dealer's stock with a private sale. The Skoda Kamiq offer from this run came back as:
 
 ```json
@@ -277,6 +307,19 @@ Detail mode also returns the full spec sheet in `details`, each published fact w
 
 Offers with no published spec rows have neither field; blank or hidden values such as an encrypted registration date are left out rather than returned as noise.
 
+Detail spec rows also carry `href` where Otomoto publishes one: a link to the same search filtered to that fact, so a dealer can open the make, version or colour of a car straight from the export and see comparable stock. Here are the first four spec rows from a real BMW X5 offer:
+
+```json
+{
+  "details": [
+    { "key": "make", "label": "Marka pojazdu", "value": "BMW", "group": "basic_information", "href": "https://www.otomoto.pl/osobowe/bmw" },
+    { "key": "model", "label": "Model pojazdu", "value": "X5", "group": "basic_information", "href": "https://www.otomoto.pl/osobowe/bmw/x5" },
+    { "key": "version", "label": "Wersja", "value": "xDrive50i Sport-Aut", "group": "basic_information", "href": "https://www.otomoto.pl/osobowe/bmw/x5/ver-xdrive50i-sport--aut" },
+    { "key": "color", "label": "Kolor", "value": "Biały", "group": "basic_information", "href": "https://www.otomoto.pl/osobowe/bmw/x5/ver-xdrive50i-sport--aut?search%5Bfilter_enum_color%5D%5B0%5D=white" }
+  ]
+}
+```
+
 Every row also carries `attributes`, the full dictionary of parameters Otomoto publishes for the car rather than a curated subset. Each entry gives Otomoto's normalized `value` and the `label` it shows a buyer, so facts such as import status, left- or right-hand drive, VIN presence and the complete equipment flags are ready to filter or enrich downstream. Search cards carry the parameters published there; offer pages carry the full set. An excerpt from a real run:
 
 ```json
@@ -339,112 +382,164 @@ Real rows from a recent run: [`sample.json`](sample.json) · [`sample.csv`](samp
 
 ```json
 {
-  "id": "6151889103",
-  "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkHnN.html",
-  "title": "Audi A4 Avant 40 TDI mHEV Quattro S Line S tronic",
-  "priceAmount": 59900,
+  "id": "6151836362",
+  "url": "https://www.otomoto.pl/osobowe/oferta/toyota-corolla-ID6IktF8.html",
+  "title": "Toyota Corolla 1.5 Comfort MS",
+  "priceAmount": 68900,
   "priceCurrency": "PLN",
   "priceIsGross": true,
-  "make": "Audi",
-  "makeSlug": "audi",
-  "model": "A4 Avant",
-  "modelSlug": "a4-avant",
-  "version": "40 TDI mHEV Quattro S Line S tronic",
+  "make": "Toyota",
+  "makeSlug": "toyota",
+  "model": "Corolla",
+  "modelSlug": "corolla",
+  "version": "1.5 Comfort MS",
   "year": 2022,
-  "mileageKm": 130818,
-  "fuelType": "diesel",
+  "mileageKm": 96800,
+  "fuelType": "petrol",
   "gearbox": "automatic",
-  "engineCapacityCm3": 1968,
-  "enginePowerHp": 204,
-  "city": "Warszawa",
-  "region": "Mazowieckie",
-  "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/psqmy18sxbc01-OTOMOTOPL/image;s=640x480",
+  "engineCapacityCm3": 1490,
+  "enginePowerHp": 125,
+  "city": "Myślenice",
+  "region": "Małopolskie",
+  "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/6j0vli57m5ih2-OTOMOTOPL/image;s=640x480",
   "sellerType": "business",
-  "sellerId": "18278851",
-  "sellerName": "Auto",
-  "sellerWebsite": "https://bydpolczynska.otomoto.pl",
-  "createdAt": "2026-11-26T19:18:33Z",
-  "shortDescription": null,
+  "sellerId": "100218",
+  "sellerName": "Caroutlet DYNAMICA",
+  "sellerWebsite": "https://caroutlet.otomoto.pl",
+  "createdAt": "2026-11-23T12:08:13Z",
+  "shortDescription": "VAT 23% Comfort 1.5VVT-i 125KM CVT 2022 r., salon PL, I właściciel",
   "categoryId": 29,
   "categoryCode": "osobowe",
   "categoryName": "Osobowe",
   "breadcrumbs": [
     "Osobowe",
-    "Audi",
-    "A4 Avant"
+    "Toyota",
+    "Corolla"
   ],
   "breadcrumbUrls": [
     "https://www.otomoto.pl/osobowe",
-    "https://www.otomoto.pl/osobowe/audi",
-    "https://www.otomoto.pl/osobowe/audi/a4-avant"
+    "https://www.otomoto.pl/osobowe/toyota",
+    "https://www.otomoto.pl/osobowe/toyota/corolla"
   ],
   "verifiedCar": false,
+  "priceEvaluation": "within_market",
+  "invoiceIssued": true,
   "promotionServices": [
     "topads",
+    "bump_up",
     "export_olx"
   ],
   "packages": [
     "Pro Plus"
   ],
-  "sellerUuid": "d0f5a189-3fa2-44eb-b500-f738b49e6e46",
+  "sellerServices": [
+    "financing",
+    "repair",
+    "fast-repair",
+    "tinsmith"
+  ],
+  "sellerUuid": "c0eb3913-b44d-4856-a3bf-f217a0b1d1cb",
   "mainFeatures": [
     "2022",
-    "130818 km",
-    "1968 cm3",
-    "Diesel"
+    "96800 km",
+    "1490 cm3",
+    "Benzyna"
   ],
   "attributes": {
     "make": {
-      "value": "audi",
-      "label": "Audi"
+      "value": "toyota",
+      "label": "Toyota"
     },
     "fuel_type": {
-      "value": "diesel",
-      "label": "Diesel"
+      "value": "petrol",
+      "label": "Benzyna"
     },
     "gearbox": {
       "value": "automatic",
       "label": "Automatyczna"
     },
+    "country_origin": {
+      "value": "pl",
+      "label": "Polska"
+    },
     "mileage": {
-      "value": "130818",
-      "label": "130818 km"
+      "value": "96800",
+      "label": "96800 km"
     },
     "engine_capacity": {
-      "value": "1968",
-      "label": "1968 cm3"
+      "value": "1490",
+      "label": "1490 cm3"
     },
     "engine_power": {
-      "value": "204",
-      "label": "204 KM"
+      "value": "125",
+      "label": "125 KM"
     },
     "model": {
-      "value": "a4-avant",
-      "label": "A4 Avant"
+      "value": "corolla",
+      "label": "Corolla"
     },
     "version": {
-      "value": "ver-40-tdi-mhev-quattro-s-line-s-tronic",
-      "label": "40 TDI mHEV Quattro S Line S tronic"
+      "value": "ver-1-5-comfort-ms",
+      "label": "1.5 Comfort MS"
     },
     "year": {
       "value": "2022",
       "label": "2022"
     }
   },
-  "scrapedAt": "2026-11-26T21:52:05Z",
-  "marketMedianPrice": 89900,
-  "priceVsMarketPct": -33.37,
-  "marketCohortCount": 5,
+  "countryOrigin": "pl",
+  "sourceUrl": "https://www.otomoto.pl/osobowe/toyota/corolla/krakow?search%5Bfilter_float_year%3Afrom%5D=2018&search%5Bfilter_float_year%3Ato%5D=2022&search%5Bfilter_float_price%3Afrom%5D=30000&search%5Bfilter_float_price%3Ato%5D=70000",
+  "pageIndex": 1,
+  "scrapedAt": "2026-11-29T22:20:42Z",
+  "marketMedianPrice": 59900,
+  "priceVsMarketPct": 15.03,
+  "marketCohortCount": 11,
   "marketOutlier": false,
-  "belowMarket": true,
-  "daysListed": 0,
-  "firstSeen": "2026-11-26T20:01:18Z",
-  "daysTracked": 0,
-  "previousPrice": 59900,
-  "priceChange": 0,
-  "priceChangePct": 0,
-  "firstSeenAt": "2026-11-26T20:01:18Z",
-  "daysToFirstList": 0
+  "belowMarket": false,
+  "bargainEligible": false,
+  "daysListed": 6,
+  "firstSeen": "2026-11-27T03:30:15Z",
+  "daysTracked": 2,
+  "previousPrice": 69300,
+  "priceChange": -400,
+  "priceChangePct": -0.58,
+  "priceHistory7d": {
+    "asOf": "2026-11-29T22:20:42Z",
+    "points": [
+      {
+        "date": "2026-11-27",
+        "price": 69300
+      },
+      {
+        "date": "2026-11-28",
+        "price": 69300
+      },
+      {
+        "date": "2026-11-29",
+        "price": 68900
+      }
+    ]
+  },
+  "observedPriceHistory": [
+    {
+      "date": "2026-11-27",
+      "price": 69300,
+      "observedAt": "2026-11-27T03:30:15Z"
+    },
+    {
+      "date": "2026-11-28",
+      "price": 69300,
+      "observedAt": "2026-11-28T00:00:00Z"
+    },
+    {
+      "date": "2026-11-29",
+      "price": 68900,
+      "observedAt": "2026-11-29T22:20:42Z"
+    }
+  ],
+  "priceObservationsCount": 3,
+  "firstSeenAt": "2026-11-27T03:30:15Z",
+  "daysToFirstList": 2
 }
 ```
 

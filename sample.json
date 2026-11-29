@@ -1,509 +1,46 @@
 [
   {
-    "id": "6151889103",
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkHnN.html",
-    "title": "Audi A4 Avant 40 TDI mHEV Quattro S Line S tronic",
-    "priceAmount": 59900,
+    "id": "6151836362",
+    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-corolla-ID6IktF8.html",
+    "title": "Toyota Corolla 1.5 Comfort MS",
+    "priceAmount": 68900,
     "priceCurrency": "PLN",
     "priceIsGross": true,
-    "make": "Audi",
-    "makeSlug": "audi",
-    "model": "A4 Avant",
-    "modelSlug": "a4-avant",
-    "version": "40 TDI mHEV Quattro S Line S tronic",
+    "make": "Toyota",
+    "makeSlug": "toyota",
+    "model": "Corolla",
+    "modelSlug": "corolla",
+    "version": "1.5 Comfort MS",
     "year": 2022,
-    "mileageKm": 130818,
-    "fuelType": "diesel",
+    "mileageKm": 96800,
+    "fuelType": "petrol",
     "gearbox": "automatic",
-    "engineCapacityCm3": 1968,
-    "enginePowerHp": 204,
-    "city": "Warszawa",
-    "region": "Mazowieckie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/psqmy18sxbc01-OTOMOTOPL/image;s=640x480",
-    "sellerType": "business",
-    "sellerId": "18278851",
-    "sellerName": "Auto",
-    "sellerWebsite": "https://bydpolczynska.otomoto.pl",
-    "createdAt": "2026-11-26T19:18:33Z",
-    "shortDescription": null,
-    "categoryId": 29,
-    "categoryCode": "osobowe",
-    "categoryName": "Osobowe",
-    "breadcrumbs": [
-      "Osobowe",
-      "Audi",
-      "A4 Avant"
-    ],
-    "breadcrumbUrls": [
-      "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/audi",
-      "https://www.otomoto.pl/osobowe/audi/a4-avant"
-    ],
-    "verifiedCar": false,
-    "promotionServices": [
-      "topads",
-      "export_olx"
-    ],
-    "packages": [
-      "Pro Plus"
-    ],
-    "sellerUuid": "d0f5a189-3fa2-44eb-b500-f738b49e6e46",
-    "mainFeatures": [
-      "2022",
-      "130818 km",
-      "1968 cm3",
-      "Diesel"
-    ],
-    "attributes": {
-      "make": {
-        "value": "audi",
-        "label": "Audi"
-      },
-      "fuel_type": {
-        "value": "diesel",
-        "label": "Diesel"
-      },
-      "gearbox": {
-        "value": "automatic",
-        "label": "Automatyczna"
-      },
-      "mileage": {
-        "value": "130818",
-        "label": "130818 km"
-      },
-      "engine_capacity": {
-        "value": "1968",
-        "label": "1968 cm3"
-      },
-      "engine_power": {
-        "value": "204",
-        "label": "204 KM"
-      },
-      "model": {
-        "value": "a4-avant",
-        "label": "A4 Avant"
-      },
-      "version": {
-        "value": "ver-40-tdi-mhev-quattro-s-line-s-tronic",
-        "label": "40 TDI mHEV Quattro S Line S tronic"
-      },
-      "year": {
-        "value": "2022",
-        "label": "2022"
-      }
-    },
-    "scrapedAt": "2026-11-26T21:52:05Z",
-    "marketMedianPrice": 89900,
-    "priceVsMarketPct": -33.37,
-    "marketCohortCount": 5,
-    "marketOutlier": false,
-    "belowMarket": true,
-    "daysListed": 0,
-    "firstSeen": "2026-11-26T20:01:18Z",
-    "daysTracked": 0,
-    "previousPrice": 59900,
-    "priceChange": 0,
-    "priceChangePct": 0,
-    "firstSeenAt": "2026-11-26T20:01:18Z",
-    "daysToFirstList": 0
-  },
-  {
-    "id": "6144498607",
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-limousine-ID6HPGMf.html",
-    "title": "Audi A4 Limousine 40 TDI S Line S tronic",
-    "priceAmount": 139900,
-    "priceCurrency": "PLN",
-    "priceIsGross": true,
-    "make": "Audi",
-    "makeSlug": "audi",
-    "model": "A4 Limousine",
-    "modelSlug": "a4-limousine",
-    "version": "40 TDI S Line S tronic",
-    "year": 2023,
-    "mileageKm": 52729,
-    "fuelType": "diesel",
-    "gearbox": "automatic",
-    "engineCapacityCm3": 1968,
-    "enginePowerHp": 190,
-    "city": "Kraków",
+    "engineCapacityCm3": 1490,
+    "enginePowerHp": 125,
+    "city": "Myślenice",
     "region": "Małopolskie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/2wqee9d467ds1-OTOMOTOPL/image;s=640x480",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/6j0vli57m5ih2-OTOMOTOPL/image;s=640x480",
     "sellerType": "business",
-    "sellerId": "10430112",
-    "sellerName": "Porsche Centrum Kraków",
-    "sellerWebsite": "https://porsche-uzywane.otomoto.pl",
-    "createdAt": "2026-11-23T11:16:02Z",
-    "shortDescription": "Audi A4",
+    "sellerId": "100218",
+    "sellerName": "Caroutlet DYNAMICA",
+    "sellerWebsite": "https://caroutlet.otomoto.pl",
+    "createdAt": "2026-11-23T12:08:13Z",
+    "shortDescription": "VAT 23% Comfort 1.5VVT-i 125KM CVT 2022 r., salon PL, I właściciel",
     "categoryId": 29,
     "categoryCode": "osobowe",
     "categoryName": "Osobowe",
     "breadcrumbs": [
       "Osobowe",
-      "Audi",
-      "A4 Limousine"
+      "Toyota",
+      "Corolla"
     ],
     "breadcrumbUrls": [
       "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/audi",
-      "https://www.otomoto.pl/osobowe/audi/a4-limousine"
+      "https://www.otomoto.pl/osobowe/toyota",
+      "https://www.otomoto.pl/osobowe/toyota/corolla"
     ],
     "verifiedCar": false,
     "priceEvaluation": "within_market",
-    "promotionServices": [
-      "bump_up",
-      "export_olx",
-      "topads"
-    ],
-    "packages": [
-      "Pro Plus"
-    ],
-    "sellerServices": [
-      "financing",
-      "repair",
-      "fast-repair",
-      "tinsmith"
-    ],
-    "sellerUuid": "175ba634-2a67-4338-b1ab-67cdb7c42ab1",
-    "mainFeatures": [
-      "2023",
-      "52729 km",
-      "1968 cm3",
-      "Diesel"
-    ],
-    "attributes": {
-      "make": {
-        "value": "audi",
-        "label": "Audi"
-      },
-      "fuel_type": {
-        "value": "diesel",
-        "label": "Diesel"
-      },
-      "gearbox": {
-        "value": "automatic",
-        "label": "Automatyczna"
-      },
-      "country_origin": {
-        "value": "pl",
-        "label": "Polska"
-      },
-      "mileage": {
-        "value": "52729",
-        "label": "52729 km"
-      },
-      "engine_capacity": {
-        "value": "1968",
-        "label": "1968 cm3"
-      },
-      "engine_power": {
-        "value": "190",
-        "label": "190 KM"
-      },
-      "model": {
-        "value": "a4-limousine",
-        "label": "A4 Limousine"
-      },
-      "version": {
-        "value": "ver-40-tdi-s-line-s-tronic",
-        "label": "40 TDI S Line S tronic"
-      },
-      "year": {
-        "value": "2023",
-        "label": "2023"
-      }
-    },
-    "countryOrigin": "pl",
-    "scrapedAt": "2026-11-26T21:52:05Z",
-    "marketMedianPrice": 98107,
-    "priceVsMarketPct": 42.6,
-    "marketCohortCount": 9,
-    "marketOutlier": false,
-    "belowMarket": false,
-    "daysListed": 3,
-    "firstSeen": "2026-11-26T20:01:18Z",
-    "daysTracked": 0,
-    "previousPrice": 139900,
-    "priceChange": 0,
-    "priceChangePct": 0,
-    "firstSeenAt": "2026-11-26T20:01:18Z",
-    "daysToFirstList": 0
-  },
-  {
-    "id": "6151843463",
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkwwF.html",
-    "title": "Audi A4 Avant 2.0 TDI Sport S tronic",
-    "priceAmount": 59999,
-    "priceCurrency": "PLN",
-    "priceIsGross": true,
-    "make": "Audi",
-    "makeSlug": "audi",
-    "model": "A4 Avant",
-    "modelSlug": "a4-avant",
-    "version": "2.0 TDI Sport S tronic",
-    "year": 2018,
-    "mileageKm": 151000,
-    "fuelType": "diesel",
-    "gearbox": "automatic",
-    "engineCapacityCm3": 1968,
-    "enginePowerHp": 190,
-    "city": "Żary",
-    "region": "Lubuskie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/h6dz4gffh9r13-OTOMOTOPL/image;s=640x480",
-    "sellerType": "business",
-    "sellerId": "14527555",
-    "sellerName": "BLU AUTO",
-    "sellerWebsite": "https://AUTO-BLU.otomoto.pl",
-    "createdAt": "2026-11-23T21:23:13Z",
-    "shortDescription": "Manhattan Grau",
-    "categoryId": 29,
-    "categoryCode": "osobowe",
-    "categoryName": "Osobowe",
-    "breadcrumbs": [
-      "Osobowe",
-      "Audi",
-      "A4 Avant"
-    ],
-    "breadcrumbUrls": [
-      "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/audi",
-      "https://www.otomoto.pl/osobowe/audi/a4-avant"
-    ],
-    "verifiedCar": true,
-    "promotionServices": [
-      "export_olx",
-      "topads"
-    ],
-    "packages": [
-      "Pro Plus"
-    ],
-    "sellerUuid": "7db966d7-08fd-40da-904d-720805be9c87",
-    "mainFeatures": [
-      "2018",
-      "151000 km",
-      "1968 cm3",
-      "Diesel"
-    ],
-    "attributes": {
-      "make": {
-        "value": "audi",
-        "label": "Audi"
-      },
-      "fuel_type": {
-        "value": "diesel",
-        "label": "Diesel"
-      },
-      "gearbox": {
-        "value": "automatic",
-        "label": "Automatyczna"
-      },
-      "country_origin": {
-        "value": "d",
-        "label": "Niemcy"
-      },
-      "mileage": {
-        "value": "151000",
-        "label": "151000 km"
-      },
-      "engine_capacity": {
-        "value": "1968",
-        "label": "1968 cm3"
-      },
-      "engine_power": {
-        "value": "190",
-        "label": "190 KM"
-      },
-      "model": {
-        "value": "a4-avant",
-        "label": "A4 Avant"
-      },
-      "version": {
-        "value": "ver-2-0-tdi-sport-s-tronic",
-        "label": "2.0 TDI Sport S tronic"
-      },
-      "year": {
-        "value": "2018",
-        "label": "2018"
-      }
-    },
-    "countryOrigin": "de",
-    "scrapedAt": "2026-11-26T21:52:05Z",
-    "marketMedianPrice": 69999,
-    "priceVsMarketPct": -14.29,
-    "marketCohortCount": 7,
-    "marketOutlier": false,
-    "belowMarket": true,
-    "daysListed": 3,
-    "firstSeen": "2026-11-26T20:01:18Z",
-    "daysTracked": 0,
-    "previousPrice": 59999,
-    "priceChange": 0,
-    "priceChangePct": 0,
-    "firstSeenAt": "2026-11-26T20:01:18Z",
-    "daysToFirstList": 0
-  },
-  {
-    "id": "6151869049",
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6IkCal.html",
-    "title": "Audi A4 Avant 40 TDI Quattro Sport S tronic",
-    "priceAmount": 82900,
-    "priceCurrency": "PLN",
-    "priceIsGross": true,
-    "make": "Audi",
-    "makeSlug": "audi",
-    "model": "A4 Avant",
-    "modelSlug": "a4-avant",
-    "version": "40 TDI Quattro Sport S tronic",
-    "year": 2019,
-    "mileageKm": 159000,
-    "fuelType": "diesel",
-    "gearbox": "automatic",
-    "engineCapacityCm3": 1968,
-    "enginePowerHp": 190,
-    "city": "Zagórze",
-    "region": "Małopolskie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/c87cmd0xv4zt1-OTOMOTOPL/image;s=640x480",
-    "sellerType": "business",
-    "sellerId": "16513653",
-    "sellerName": "AUTO_BS Import Samochodów z UE",
-    "sellerWebsite": "https://AUTOBS.otomoto.pl",
-    "createdAt": "2026-11-26T08:41:22Z",
-    "shortDescription": "LIFT~QUATTRO~2.0TDi_190Ps_STronic~Kamera~Klima3Strefy~PełneASO~Masaże",
-    "categoryId": 29,
-    "categoryCode": "osobowe",
-    "categoryName": "Osobowe",
-    "breadcrumbs": [
-      "Osobowe",
-      "Audi",
-      "A4 Avant"
-    ],
-    "breadcrumbUrls": [
-      "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/audi",
-      "https://www.otomoto.pl/osobowe/audi/a4-avant"
-    ],
-    "verifiedCar": false,
-    "priceEvaluation": "within_market",
-    "promotionServices": [
-      "topads",
-      "ad_homepage",
-      "bump_up",
-      "export_olx"
-    ],
-    "packages": [
-      "Pro Plus"
-    ],
-    "sellerServices": [
-      "financing",
-      "itp",
-      "home-delivery",
-      "buyback"
-    ],
-    "sellerUuid": "f856747e-c1aa-41e4-8a6e-b4a77126f5eb",
-    "mainFeatures": [
-      "2019",
-      "159000 km",
-      "1968 cm3",
-      "Diesel"
-    ],
-    "attributes": {
-      "make": {
-        "value": "audi",
-        "label": "Audi"
-      },
-      "fuel_type": {
-        "value": "diesel",
-        "label": "Diesel"
-      },
-      "gearbox": {
-        "value": "automatic",
-        "label": "Automatyczna"
-      },
-      "country_origin": {
-        "value": "d",
-        "label": "Niemcy"
-      },
-      "mileage": {
-        "value": "159000",
-        "label": "159000 km"
-      },
-      "engine_capacity": {
-        "value": "1968",
-        "label": "1968 cm3"
-      },
-      "engine_power": {
-        "value": "190",
-        "label": "190 KM"
-      },
-      "model": {
-        "value": "a4-avant",
-        "label": "A4 Avant"
-      },
-      "version": {
-        "value": "ver-40-tdi-quattro-sport-s-tronic",
-        "label": "40 TDI Quattro Sport S tronic"
-      },
-      "year": {
-        "value": "2019",
-        "label": "2019"
-      }
-    },
-    "countryOrigin": "de",
-    "scrapedAt": "2026-11-26T21:52:05Z",
-    "marketMedianPrice": 76700,
-    "priceVsMarketPct": 8.08,
-    "marketCohortCount": 7,
-    "marketOutlier": false,
-    "belowMarket": false,
-    "daysListed": 0,
-    "firstSeen": "2026-11-26T20:01:18Z",
-    "daysTracked": 0,
-    "previousPrice": 82900,
-    "priceChange": 0,
-    "priceChangePct": 0,
-    "firstSeenAt": "2026-11-26T20:01:18Z",
-    "daysToFirstList": 0
-  },
-  {
-    "id": "6151315133",
-    "url": "https://www.otomoto.pl/osobowe/oferta/audi-a4-allroad-ID6Iii4d.html",
-    "title": "Audi A4 Allroad 40 TDI mHEV Quattro S tronic",
-    "priceAmount": 73900,
-    "priceCurrency": "PLN",
-    "priceIsGross": true,
-    "make": "Audi",
-    "makeSlug": "audi",
-    "model": "A4 Allroad",
-    "modelSlug": "a4-allroad",
-    "version": "40 TDI mHEV Quattro S tronic",
-    "year": 2023,
-    "mileageKm": 198837,
-    "fuelType": "diesel",
-    "gearbox": "automatic",
-    "engineCapacityCm3": 1968,
-    "enginePowerHp": 204,
-    "city": "Warszawa",
-    "region": "Mazowieckie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/54f83c8w4yqt2-OTOMOTOPL/image;s=640x480",
-    "sellerType": "business",
-    "sellerId": "18774268",
-    "sellerName": "TradeUp",
-    "sellerWebsite": "https://tradeup.otomoto.pl",
-    "createdAt": "2026-11-24T09:19:30Z",
-    "shortDescription": "Audi A4 Allroad 2023 I Salon Polska",
-    "categoryId": 29,
-    "categoryCode": "osobowe",
-    "categoryName": "Osobowe",
-    "breadcrumbs": [
-      "Osobowe",
-      "Audi",
-      "A4 Allroad"
-    ],
-    "breadcrumbUrls": [
-      "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/audi",
-      "https://www.otomoto.pl/osobowe/audi/a4-allroad"
-    ],
-    "verifiedCar": false,
     "invoiceIssued": true,
     "promotionServices": [
       "topads",
@@ -516,24 +53,24 @@
     "sellerServices": [
       "financing",
       "repair",
-      "tire-change",
-      "car-wash"
+      "fast-repair",
+      "tinsmith"
     ],
-    "sellerUuid": "dc77df8e-acf9-4dff-907a-92222652c933",
+    "sellerUuid": "c0eb3913-b44d-4856-a3bf-f217a0b1d1cb",
     "mainFeatures": [
-      "2023",
-      "198837 km",
-      "1968 cm3",
-      "Diesel"
+      "2022",
+      "96800 km",
+      "1490 cm3",
+      "Benzyna"
     ],
     "attributes": {
       "make": {
-        "value": "audi",
-        "label": "Audi"
+        "value": "toyota",
+        "label": "Toyota"
       },
       "fuel_type": {
-        "value": "diesel",
-        "label": "Diesel"
+        "value": "petrol",
+        "label": "Benzyna"
       },
       "gearbox": {
         "value": "automatic",
@@ -544,72 +81,590 @@
         "label": "Polska"
       },
       "mileage": {
-        "value": "198837",
-        "label": "198837 km"
+        "value": "96800",
+        "label": "96800 km"
       },
       "engine_capacity": {
-        "value": "1968",
-        "label": "1968 cm3"
+        "value": "1490",
+        "label": "1490 cm3"
       },
       "engine_power": {
-        "value": "204",
-        "label": "204 KM"
+        "value": "125",
+        "label": "125 KM"
       },
       "model": {
-        "value": "a4-allroad",
-        "label": "A4 Allroad"
+        "value": "corolla",
+        "label": "Corolla"
       },
       "version": {
-        "value": "ver-40-tdi-mhev-quattro-s-tronic",
-        "label": "40 TDI mHEV Quattro S tronic"
+        "value": "ver-1-5-comfort-ms",
+        "label": "1.5 Comfort MS"
       },
       "year": {
-        "value": "2023",
-        "label": "2023"
+        "value": "2022",
+        "label": "2022"
       }
     },
     "countryOrigin": "pl",
-    "scrapedAt": "2026-11-26T21:52:05Z",
-    "marketMedianPrice": 129900,
-    "priceVsMarketPct": -43.11,
+    "sourceUrl": "https://www.otomoto.pl/osobowe/toyota/corolla/krakow?search%5Bfilter_float_year%3Afrom%5D=2018&search%5Bfilter_float_year%3Ato%5D=2022&search%5Bfilter_float_price%3Afrom%5D=30000&search%5Bfilter_float_price%3Ato%5D=70000",
+    "pageIndex": 1,
+    "scrapedAt": "2026-11-29T22:20:42Z",
+    "marketMedianPrice": 59900,
+    "priceVsMarketPct": 15.03,
     "marketCohortCount": 11,
-    "marketOutlier": true,
+    "marketOutlier": false,
     "belowMarket": false,
-    "daysListed": 2,
-    "firstSeen": "2026-11-25T12:47:19Z",
-    "daysTracked": 1,
-    "previousPrice": 72900,
-    "priceChange": 1000,
-    "priceChangePct": 1.37,
+    "bargainEligible": false,
+    "daysListed": 6,
+    "firstSeen": "2026-11-27T03:30:15Z",
+    "daysTracked": 2,
+    "previousPrice": 69300,
+    "priceChange": -400,
+    "priceChangePct": -0.58,
     "priceHistory7d": {
-      "asOf": "2026-11-26T21:52:05Z",
+      "asOf": "2026-11-29T22:20:42Z",
+      "points": [
+        {
+          "date": "2026-11-27",
+          "price": 69300
+        },
+        {
+          "date": "2026-11-28",
+          "price": 69300
+        },
+        {
+          "date": "2026-11-29",
+          "price": 68900
+        }
+      ]
+    },
+    "observedPriceHistory": [
+      {
+        "date": "2026-11-27",
+        "price": 69300,
+        "observedAt": "2026-11-27T03:30:15Z"
+      },
+      {
+        "date": "2026-11-28",
+        "price": 69300,
+        "observedAt": "2026-11-28T00:00:00Z"
+      },
+      {
+        "date": "2026-11-29",
+        "price": 68900,
+        "observedAt": "2026-11-29T22:20:42Z"
+      }
+    ],
+    "priceObservationsCount": 3,
+    "firstSeenAt": "2026-11-27T03:30:15Z",
+    "daysToFirstList": 2
+  },
+  {
+    "id": "6151727118",
+    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-corolla-ID6Ik1f8.html",
+    "title": "Toyota Corolla 1.5 Comfort",
+    "priceAmount": 66900,
+    "priceCurrency": "PLN",
+    "priceIsGross": true,
+    "make": "Toyota",
+    "makeSlug": "toyota",
+    "model": "Corolla",
+    "modelSlug": "corolla",
+    "version": "1.5 Comfort",
+    "year": 2022,
+    "mileageKm": 53600,
+    "fuelType": "petrol",
+    "gearbox": "manual",
+    "engineCapacityCm3": 1490,
+    "enginePowerHp": 125,
+    "city": "Myślenice",
+    "region": "Małopolskie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/mozpfvdvse722-OTOMOTOPL/image;s=640x480",
+    "sellerType": "business",
+    "sellerId": "100218",
+    "sellerName": "Caroutlet DYNAMICA",
+    "sellerWebsite": "https://caroutlet.otomoto.pl",
+    "createdAt": "2026-11-16T22:11:29Z",
+    "shortDescription": "VAT 23% Comfort 1.5VVT-i 125KM M6 2022/2023 r., salon PL",
+    "categoryId": 29,
+    "categoryCode": "osobowe",
+    "categoryName": "Osobowe",
+    "breadcrumbs": [
+      "Osobowe",
+      "Toyota",
+      "Corolla"
+    ],
+    "breadcrumbUrls": [
+      "https://www.otomoto.pl/osobowe",
+      "https://www.otomoto.pl/osobowe/toyota",
+      "https://www.otomoto.pl/osobowe/toyota/corolla"
+    ],
+    "verifiedCar": false,
+    "priceEvaluation": "within_market",
+    "invoiceIssued": true,
+    "promotionServices": [
+      "topads",
+      "bump_up",
+      "export_olx"
+    ],
+    "packages": [
+      "Pro Plus"
+    ],
+    "sellerServices": [
+      "financing",
+      "repair",
+      "fast-repair",
+      "tinsmith"
+    ],
+    "sellerUuid": "c0eb3913-b44d-4856-a3bf-f217a0b1d1cb",
+    "mainFeatures": [
+      "2022",
+      "53600 km",
+      "1490 cm3",
+      "Benzyna"
+    ],
+    "attributes": {
+      "make": {
+        "value": "toyota",
+        "label": "Toyota"
+      },
+      "fuel_type": {
+        "value": "petrol",
+        "label": "Benzyna"
+      },
+      "gearbox": {
+        "value": "manual",
+        "label": "Manualna"
+      },
+      "country_origin": {
+        "value": "pl",
+        "label": "Polska"
+      },
+      "mileage": {
+        "value": "53600",
+        "label": "53600 km"
+      },
+      "engine_capacity": {
+        "value": "1490",
+        "label": "1490 cm3"
+      },
+      "engine_power": {
+        "value": "125",
+        "label": "125 KM"
+      },
+      "model": {
+        "value": "corolla",
+        "label": "Corolla"
+      },
+      "version": {
+        "value": "ver-1-5-comfort",
+        "label": "1.5 Comfort"
+      },
+      "year": {
+        "value": "2022",
+        "label": "2022"
+      }
+    },
+    "countryOrigin": "pl",
+    "sourceUrl": "https://www.otomoto.pl/osobowe/toyota/corolla/krakow?search%5Bfilter_float_year%3Afrom%5D=2018&search%5Bfilter_float_year%3Ato%5D=2022&search%5Bfilter_float_price%3Afrom%5D=30000&search%5Bfilter_float_price%3Ato%5D=70000",
+    "pageIndex": 1,
+    "scrapedAt": "2026-11-29T22:20:42Z",
+    "marketMedianPrice": 65449,
+    "priceVsMarketPct": 2.22,
+    "marketCohortCount": 10,
+    "marketOutlier": false,
+    "belowMarket": false,
+    "bargainEligible": false,
+    "daysListed": 13,
+    "firstSeen": "2026-11-29T21:41:49Z",
+    "daysTracked": 0,
+    "previousPrice": 66900,
+    "priceChange": 0,
+    "priceChangePct": 0,
+    "firstSeenAt": "2026-11-29T21:41:49Z",
+    "daysToFirstList": 0
+  },
+  {
+    "id": "6151666559",
+    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-corolla-ID6IjLun.html",
+    "title": "Toyota Corolla 1.2 T Comfort",
+    "priceAmount": 64900,
+    "priceCurrency": "PLN",
+    "priceIsGross": true,
+    "make": "Toyota",
+    "makeSlug": "toyota",
+    "model": "Corolla",
+    "modelSlug": "corolla",
+    "version": "1.2 T Comfort",
+    "year": 2019,
+    "mileageKm": 31210,
+    "fuelType": "petrol",
+    "gearbox": "manual",
+    "engineCapacityCm3": 1197,
+    "enginePowerHp": 116,
+    "city": "Kraków",
+    "region": "Małopolskie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/pzwybbsmhesu-OTOMOTOPL/image;s=640x480",
+    "sellerType": "business",
+    "sellerId": "5973440",
+    "sellerName": "TOYOTA ROMANOWSKI KRAKÓW",
+    "sellerWebsite": "https://lexus-toyota.otomoto.pl",
+    "createdAt": "2026-11-13T07:51:22Z",
+    "shortDescription": "Salon PL: 1.2 T 116KM, Comfort",
+    "categoryId": 29,
+    "categoryCode": "osobowe",
+    "categoryName": "Osobowe",
+    "breadcrumbs": [
+      "Osobowe",
+      "Toyota",
+      "Corolla"
+    ],
+    "breadcrumbUrls": [
+      "https://www.otomoto.pl/osobowe",
+      "https://www.otomoto.pl/osobowe/toyota",
+      "https://www.otomoto.pl/osobowe/toyota/corolla"
+    ],
+    "verifiedCar": true,
+    "priceEvaluation": "within_market",
+    "promotionServices": [
+      "bump_up",
+      "export_olx",
+      "topads"
+    ],
+    "packages": [
+      "Ultra"
+    ],
+    "sellerServices": [
+      "financing",
+      "repair",
+      "fast-repair",
+      "tinsmith"
+    ],
+    "sellerUuid": "edea06b6-2151-4503-a555-1ef5837ba168",
+    "mainFeatures": [
+      "2019",
+      "31210 km",
+      "1197 cm3",
+      "Benzyna"
+    ],
+    "attributes": {
+      "make": {
+        "value": "toyota",
+        "label": "Toyota"
+      },
+      "fuel_type": {
+        "value": "petrol",
+        "label": "Benzyna"
+      },
+      "gearbox": {
+        "value": "manual",
+        "label": "Manualna"
+      },
+      "country_origin": {
+        "value": "pl",
+        "label": "Polska"
+      },
+      "mileage": {
+        "value": "31210",
+        "label": "31210 km"
+      },
+      "engine_capacity": {
+        "value": "1197",
+        "label": "1197 cm3"
+      },
+      "engine_power": {
+        "value": "116",
+        "label": "116 KM"
+      },
+      "model": {
+        "value": "corolla",
+        "label": "Corolla"
+      },
+      "version": {
+        "value": "ver-1-2-t-comfort",
+        "label": "1.2 T Comfort"
+      },
+      "year": {
+        "value": "2019",
+        "label": "2019"
+      }
+    },
+    "countryOrigin": "pl",
+    "sourceUrl": "https://www.otomoto.pl/osobowe/toyota/corolla/krakow?search%5Bfilter_float_year%3Afrom%5D=2018&search%5Bfilter_float_year%3Ato%5D=2022&search%5Bfilter_float_price%3Afrom%5D=30000&search%5Bfilter_float_price%3Ato%5D=70000",
+    "pageIndex": 1,
+    "scrapedAt": "2026-11-29T22:20:42Z",
+    "marketMedianPrice": 58000,
+    "priceVsMarketPct": 11.9,
+    "marketCohortCount": 5,
+    "marketOutlier": false,
+    "belowMarket": false,
+    "bargainEligible": false,
+    "daysListed": 16,
+    "firstSeen": "2026-11-29T21:41:49Z",
+    "daysTracked": 0,
+    "previousPrice": 64900,
+    "priceChange": 0,
+    "priceChangePct": 0,
+    "firstSeenAt": "2026-11-29T21:41:49Z",
+    "daysToFirstList": 0
+  },
+  {
+    "id": "6151910104",
+    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-corolla-ID6IkMQv.html",
+    "title": "Toyota Corolla",
+    "priceAmount": 58000,
+    "priceCurrency": "PLN",
+    "priceIsGross": true,
+    "make": "Toyota",
+    "makeSlug": "toyota",
+    "model": "Corolla",
+    "modelSlug": "corolla",
+    "version": null,
+    "year": 2019,
+    "mileageKm": 79384,
+    "fuelType": "petrol",
+    "gearbox": "manual",
+    "engineCapacityCm3": 1598,
+    "enginePowerHp": 132,
+    "city": "Kraków",
+    "region": "Małopolskie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/ux9zmmp7td063-OTOMOTOPL/image;s=640x480",
+    "sellerType": "business",
+    "sellerId": "10451822",
+    "sellerName": "AAA AUTO +19 000 sprawdzonych aut w ofercie ! Kredyt od 0% wkładu własnego",
+    "sellerWebsite": "https://aaaautokrakow.otomoto.pl",
+    "createdAt": "2026-11-27T08:21:19Z",
+    "shortDescription": "1.6 Valvematic Comfort , Salon Polska, 1. Właściciel, Serwis ASO,",
+    "categoryId": 29,
+    "categoryCode": "osobowe",
+    "categoryName": "Osobowe",
+    "breadcrumbs": [
+      "Osobowe",
+      "Toyota",
+      "Corolla"
+    ],
+    "breadcrumbUrls": [
+      "https://www.otomoto.pl/osobowe",
+      "https://www.otomoto.pl/osobowe/toyota",
+      "https://www.otomoto.pl/osobowe/toyota/corolla"
+    ],
+    "verifiedCar": false,
+    "priceEvaluation": "below_market",
+    "promotionServices": [
+      "export_olx"
+    ],
+    "packages": [
+      "Pro Plus"
+    ],
+    "sellerServices": [
+      "financing",
+      "itp",
+      "insurance",
+      "home-delivery"
+    ],
+    "sellerUuid": "21ee7edf-6ac1-4ab8-a793-800ed1fa1bf6",
+    "mainFeatures": [
+      "2019",
+      "79384 km",
+      "1598 cm3",
+      "Benzyna"
+    ],
+    "attributes": {
+      "make": {
+        "value": "toyota",
+        "label": "Toyota"
+      },
+      "fuel_type": {
+        "value": "petrol",
+        "label": "Benzyna"
+      },
+      "gearbox": {
+        "value": "manual",
+        "label": "Manualna"
+      },
+      "country_origin": {
+        "value": "pl",
+        "label": "Polska"
+      },
+      "mileage": {
+        "value": "79384",
+        "label": "79384 km"
+      },
+      "engine_capacity": {
+        "value": "1598",
+        "label": "1598 cm3"
+      },
+      "engine_power": {
+        "value": "132",
+        "label": "132 KM"
+      },
+      "model": {
+        "value": "corolla",
+        "label": "Corolla"
+      },
+      "year": {
+        "value": "2019",
+        "label": "2019"
+      }
+    },
+    "countryOrigin": "pl",
+    "sourceUrl": "https://www.otomoto.pl/osobowe/toyota/corolla/krakow?search%5Bfilter_float_year%3Afrom%5D=2018&search%5Bfilter_float_year%3Ato%5D=2022&search%5Bfilter_float_price%3Afrom%5D=30000&search%5Bfilter_float_price%3Ato%5D=70000",
+    "pageIndex": 1,
+    "scrapedAt": "2026-11-29T22:20:42Z",
+    "marketMedianPrice": 58000,
+    "priceVsMarketPct": 0,
+    "marketCohortCount": 5,
+    "marketOutlier": false,
+    "belowMarket": false,
+    "bargainEligible": false,
+    "daysListed": 2,
+    "firstSeen": "2026-11-29T21:41:49Z",
+    "daysTracked": 0,
+    "previousPrice": 58000,
+    "priceChange": 0,
+    "priceChangePct": 0,
+    "firstSeenAt": "2026-11-29T21:41:49Z",
+    "daysToFirstList": 0
+  },
+  {
+    "id": "6151747660",
+    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-corolla-ID6Ik6As.html",
+    "title": "Toyota Corolla 1.8 Hybrid Active",
+    "priceAmount": 65899,
+    "priceCurrency": "PLN",
+    "priceIsGross": true,
+    "make": "Toyota",
+    "makeSlug": "toyota",
+    "model": "Corolla",
+    "modelSlug": "corolla",
+    "version": "1.8 Hybrid Active",
+    "year": 2022,
+    "mileageKm": 68817,
+    "fuelType": "hybrid",
+    "gearbox": "automatic",
+    "engineCapacityCm3": 1798,
+    "enginePowerHp": 122,
+    "city": "Modlniczka",
+    "region": "Małopolskie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/du70unq2c5691-OTOMOTOPL/image;s=640x480",
+    "sellerType": "business",
+    "sellerId": "4817553",
+    "sellerName": "Ayvens Kraków",
+    "sellerWebsite": "https://ayvens-krakow.otomoto.pl",
+    "createdAt": "2026-11-18T08:19:31Z",
+    "shortDescription": "Toyota Corolla 1 8 Hybrid 122 KM E Cvt Active",
+    "categoryId": 29,
+    "categoryCode": "osobowe",
+    "categoryName": "Osobowe",
+    "breadcrumbs": [
+      "Osobowe",
+      "Toyota",
+      "Corolla"
+    ],
+    "breadcrumbUrls": [
+      "https://www.otomoto.pl/osobowe",
+      "https://www.otomoto.pl/osobowe/toyota",
+      "https://www.otomoto.pl/osobowe/toyota/corolla"
+    ],
+    "verifiedCar": false,
+    "priceEvaluation": "below_market",
+    "invoiceIssued": true,
+    "promotionServices": [
+      "bump_up",
+      "export_olx"
+    ],
+    "sellerUuid": "c1ceeb13-50ac-4598-866e-35547e73de5c",
+    "mainFeatures": [
+      "2022",
+      "68817 km",
+      "1798 cm3",
+      "Hybryda"
+    ],
+    "attributes": {
+      "make": {
+        "value": "toyota",
+        "label": "Toyota"
+      },
+      "fuel_type": {
+        "value": "hybrid",
+        "label": "Hybryda"
+      },
+      "gearbox": {
+        "value": "automatic",
+        "label": "Automatyczna"
+      },
+      "country_origin": {
+        "value": "pl",
+        "label": "Polska"
+      },
+      "mileage": {
+        "value": "68817",
+        "label": "68817 km"
+      },
+      "engine_capacity": {
+        "value": "1798",
+        "label": "1798 cm3"
+      },
+      "engine_power": {
+        "value": "122",
+        "label": "122 KM"
+      },
+      "model": {
+        "value": "corolla",
+        "label": "Corolla"
+      },
+      "version": {
+        "value": "ver-1-8-hybrid-active",
+        "label": "1.8 Hybrid Active"
+      },
+      "year": {
+        "value": "2022",
+        "label": "2022"
+      }
+    },
+    "countryOrigin": "pl",
+    "sourceUrl": "https://www.otomoto.pl/osobowe/toyota/corolla/krakow?search%5Bfilter_float_year%3Afrom%5D=2018&search%5Bfilter_float_year%3Ato%5D=2022&search%5Bfilter_float_price%3Afrom%5D=30000&search%5Bfilter_float_price%3Ato%5D=70000",
+    "pageIndex": 1,
+    "scrapedAt": "2026-11-29T22:20:42Z",
+    "marketMedianPrice": 65899,
+    "priceVsMarketPct": 0,
+    "marketCohortCount": 13,
+    "marketOutlier": false,
+    "belowMarket": false,
+    "bargainEligible": false,
+    "daysListed": 11,
+    "firstSeen": "2026-11-25T00:09:12Z",
+    "daysTracked": 4,
+    "previousPrice": 65899,
+    "priceChange": 0,
+    "priceChangePct": 0,
+    "priceHistory7d": {
+      "asOf": "2026-11-29T22:20:42Z",
       "points": [
         {
           "date": "2026-11-25",
-          "price": 72900
+          "price": 69899
         },
         {
-          "date": "2026-11-26",
-          "price": 73900
+          "date": "2026-11-29",
+          "price": 65899
         }
       ]
     },
     "observedPriceHistory": [
       {
         "date": "2026-11-25",
-        "price": 72900
+        "price": 69899,
+        "observedAt": "2026-11-25T00:09:12Z"
       },
       {
-        "date": "2026-11-26",
-        "price": 72900
-      },
-      {
-        "date": "2026-11-26",
-        "price": 73900
+        "date": "2026-11-29",
+        "price": 65899,
+        "observedAt": "2026-11-29T22:20:42Z"
       }
     ],
-    "priceObservationsCount": 3,
-    "firstSeenAt": "2026-11-25T12:47:19Z",
-    "daysToFirstList": 1
+    "priceObservationsCount": 2,
+    "firstSeenAt": "2026-11-25T00:09:12Z",
+    "daysToFirstList": 4
   }
 ]
