@@ -1,47 +1,46 @@
 [
   {
-    "id": "6151836362",
-    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-corolla-ID6IktF8.html",
-    "title": "Toyota Corolla 1.5 Comfort MS",
-    "priceAmount": 68900,
+    "id": "6151675450",
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IjNNM.html",
+    "title": "BMW Seria 3 318d Advantage",
+    "priceAmount": 48900,
     "priceCurrency": "PLN",
     "priceIsGross": true,
-    "make": "Toyota",
-    "makeSlug": "toyota",
-    "model": "Corolla",
-    "modelSlug": "corolla",
-    "version": "1.5 Comfort MS",
-    "year": 2022,
-    "mileageKm": 96800,
-    "fuelType": "petrol",
+    "make": "BMW",
+    "makeSlug": "bmw",
+    "model": "Seria 3",
+    "modelSlug": "seria-3",
+    "version": "318d Advantage",
+    "year": 2017,
+    "mileageKm": 149286,
+    "fuelType": "diesel",
     "gearbox": "automatic",
-    "engineCapacityCm3": 1490,
-    "enginePowerHp": 125,
-    "city": "Myślenice",
-    "region": "Małopolskie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/6j0vli57m5ih2-OTOMOTOPL/image;s=640x480",
+    "engineCapacityCm3": 1995,
+    "enginePowerHp": 150,
+    "city": "Warszawa",
+    "region": "Mazowieckie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/25rtd01rykmp-OTOMOTOPL/image;s=640x480",
     "sellerType": "business",
-    "sellerId": "100218",
-    "sellerName": "Caroutlet DYNAMICA",
-    "sellerWebsite": "https://caroutlet.otomoto.pl",
-    "createdAt": "2026-11-23T12:08:13Z",
-    "shortDescription": "VAT 23% Comfort 1.5VVT-i 125KM CVT 2022 r., salon PL, I właściciel",
+    "sellerId": "2528073",
+    "sellerName": "Autohero Center Warszawa Młociny",
+    "sellerWebsite": "https://Autohero.otomoto.pl",
+    "createdAt": "2026-11-13T13:47:20Z",
+    "shortDescription": "GT Automat Nawigacja Tempomat PDC",
     "categoryId": 29,
     "categoryCode": "osobowe",
     "categoryName": "Osobowe",
     "breadcrumbs": [
       "Osobowe",
-      "Toyota",
-      "Corolla"
+      "BMW",
+      "Seria 3"
     ],
     "breadcrumbUrls": [
       "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/toyota",
-      "https://www.otomoto.pl/osobowe/toyota/corolla"
+      "https://www.otomoto.pl/osobowe/bmw",
+      "https://www.otomoto.pl/osobowe/bmw/seria-3"
     ],
     "verifiedCar": false,
-    "priceEvaluation": "within_market",
-    "invoiceIssued": true,
+    "priceEvaluation": "below_market",
     "promotionServices": [
       "topads",
       "bump_up",
@@ -52,542 +51,156 @@
     ],
     "sellerServices": [
       "financing",
-      "repair",
-      "fast-repair",
-      "tinsmith"
+      "insurance",
+      "home-delivery"
     ],
-    "sellerUuid": "c0eb3913-b44d-4856-a3bf-f217a0b1d1cb",
+    "sellerUuid": "2eea5963-272e-4810-9f4a-88e2dab6ee4b",
     "mainFeatures": [
-      "2022",
-      "96800 km",
-      "1490 cm3",
-      "Benzyna"
+      "2017",
+      "149286 km",
+      "1995 cm3",
+      "Diesel"
     ],
     "attributes": {
       "make": {
-        "value": "toyota",
-        "label": "Toyota"
+        "value": "bmw",
+        "label": "BMW"
       },
       "fuel_type": {
-        "value": "petrol",
-        "label": "Benzyna"
+        "value": "diesel",
+        "label": "Diesel"
       },
       "gearbox": {
         "value": "automatic",
         "label": "Automatyczna"
       },
       "country_origin": {
-        "value": "pl",
-        "label": "Polska"
+        "value": "b",
+        "label": "Belgia"
       },
       "mileage": {
-        "value": "96800",
-        "label": "96800 km"
+        "value": "149286",
+        "label": "149286 km"
       },
       "engine_capacity": {
-        "value": "1490",
-        "label": "1490 cm3"
+        "value": "1995",
+        "label": "1995 cm3"
       },
       "engine_power": {
-        "value": "125",
-        "label": "125 KM"
+        "value": "150",
+        "label": "150 KM"
       },
       "model": {
-        "value": "corolla",
-        "label": "Corolla"
+        "value": "seria-3",
+        "label": "Seria 3"
       },
       "version": {
-        "value": "ver-1-5-comfort-ms",
-        "label": "1.5 Comfort MS"
+        "value": "ver-318d-advantage",
+        "label": "318d Advantage"
       },
       "year": {
-        "value": "2022",
-        "label": "2022"
+        "value": "2017",
+        "label": "2017"
       }
     },
-    "countryOrigin": "pl",
-    "sourceUrl": "https://www.otomoto.pl/osobowe/toyota/corolla/krakow?search%5Bfilter_float_year%3Afrom%5D=2018&search%5Bfilter_float_year%3Ato%5D=2022&search%5Bfilter_float_price%3Afrom%5D=30000&search%5Bfilter_float_price%3Ato%5D=70000",
+    "countryOrigin": "be",
+    "sourceUrl": "https://www.otomoto.pl/osobowe/bmw/seria-3/warszawa",
     "pageIndex": 1,
-    "scrapedAt": "2026-11-29T22:20:42Z",
-    "marketMedianPrice": 59900,
-    "priceVsMarketPct": 15.03,
-    "marketCohortCount": 11,
-    "marketOutlier": false,
-    "belowMarket": false,
-    "bargainEligible": false,
-    "daysListed": 6,
-    "firstSeen": "2026-11-27T03:30:15Z",
-    "daysTracked": 2,
-    "previousPrice": 69300,
-    "priceChange": -400,
-    "priceChangePct": -0.58,
-    "priceHistory7d": {
-      "asOf": "2026-11-29T22:20:42Z",
-      "points": [
-        {
-          "date": "2026-11-27",
-          "price": 69300
-        },
-        {
-          "date": "2026-11-28",
-          "price": 69300
-        },
-        {
-          "date": "2026-11-29",
-          "price": 68900
-        }
-      ]
-    },
-    "observedPriceHistory": [
+    "scrapedAt": "2026-12-01T00:31:20Z",
+    "changeType": "changed",
+    "firstSeenAt": "2026-11-27T04:20:05Z",
+    "lastSeenAt": "2026-12-01T00:31:20Z",
+    "previousPriceAmount": 50000,
+    "previousPriceCurrency": "PLN",
+    "previousPriceEvaluation": "within_market",
+    "priceHistory": [
       {
-        "date": "2026-11-27",
-        "price": 69300,
-        "observedAt": "2026-11-27T03:30:15Z"
+        "at": "2026-11-27T04:20:05Z",
+        "price": 50000
       },
       {
-        "date": "2026-11-28",
-        "price": 69300,
-        "observedAt": "2026-11-28T00:00:00Z"
-      },
-      {
-        "date": "2026-11-29",
-        "price": 68900,
-        "observedAt": "2026-11-29T22:20:42Z"
+        "at": "2026-12-01T00:31:20Z",
+        "price": 48900
       }
     ],
-    "priceObservationsCount": 3,
-    "firstSeenAt": "2026-11-27T03:30:15Z",
-    "daysToFirstList": 2
+    "firstPrice": 50000,
+    "lowestPrice": 48900,
+    "priceDropPct": 2.2,
+    "daysOnMarket": 3,
+    "daysListed": 17,
+    "firstSeen": "2026-11-27T04:20:05Z",
+    "daysTracked": 3
   },
   {
-    "id": "6151727118",
-    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-corolla-ID6Ik1f8.html",
-    "title": "Toyota Corolla 1.5 Comfort",
-    "priceAmount": 66900,
+    "id": "6151975828",
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6Il3VA.html",
+    "title": "BMW Seria 3 330i Advantage",
+    "priceAmount": 119999,
     "priceCurrency": "PLN",
     "priceIsGross": true,
-    "make": "Toyota",
-    "makeSlug": "toyota",
-    "model": "Corolla",
-    "modelSlug": "corolla",
-    "version": "1.5 Comfort",
-    "year": 2022,
-    "mileageKm": 53600,
+    "make": "BMW",
+    "makeSlug": "bmw",
+    "model": "Seria 3",
+    "modelSlug": "seria-3",
+    "version": "330i Advantage",
+    "year": 2019,
+    "mileageKm": 107317,
     "fuelType": "petrol",
-    "gearbox": "manual",
-    "engineCapacityCm3": 1490,
-    "enginePowerHp": 125,
-    "city": "Myślenice",
-    "region": "Małopolskie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/mozpfvdvse722-OTOMOTOPL/image;s=640x480",
+    "gearbox": "automatic",
+    "engineCapacityCm3": 1998,
+    "enginePowerHp": 258,
+    "city": "Jawczyce",
+    "region": "Mazowieckie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/bwsxqim0s2gn2-OTOMOTOPL/image;s=640x480",
     "sellerType": "business",
-    "sellerId": "100218",
-    "sellerName": "Caroutlet DYNAMICA",
-    "sellerWebsite": "https://caroutlet.otomoto.pl",
-    "createdAt": "2026-11-16T22:11:29Z",
-    "shortDescription": "VAT 23% Comfort 1.5VVT-i 125KM M6 2022/2023 r., salon PL",
+    "sellerId": "13991051",
+    "sellerName": "AutoSearch - Budujemy lepszą motoryzację",
+    "sellerWebsite": "https://autosearch.otomoto.pl",
+    "createdAt": "2026-11-30T19:17:15Z",
+    "shortDescription": "30i, 258KM, Salon PL, II Wł, Bezwypadkowy, ASO, Harman, HeadUp, Szyber",
     "categoryId": 29,
     "categoryCode": "osobowe",
     "categoryName": "Osobowe",
     "breadcrumbs": [
       "Osobowe",
-      "Toyota",
-      "Corolla"
+      "BMW",
+      "Seria 3"
     ],
     "breadcrumbUrls": [
       "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/toyota",
-      "https://www.otomoto.pl/osobowe/toyota/corolla"
+      "https://www.otomoto.pl/osobowe/bmw",
+      "https://www.otomoto.pl/osobowe/bmw/seria-3"
     ],
     "verifiedCar": false,
-    "priceEvaluation": "within_market",
-    "invoiceIssued": true,
+    "priceEvaluation": "above_market",
     "promotionServices": [
       "topads",
-      "bump_up",
       "export_olx"
-    ],
-    "packages": [
-      "Pro Plus"
-    ],
-    "sellerServices": [
-      "financing",
-      "repair",
-      "fast-repair",
-      "tinsmith"
-    ],
-    "sellerUuid": "c0eb3913-b44d-4856-a3bf-f217a0b1d1cb",
-    "mainFeatures": [
-      "2022",
-      "53600 km",
-      "1490 cm3",
-      "Benzyna"
-    ],
-    "attributes": {
-      "make": {
-        "value": "toyota",
-        "label": "Toyota"
-      },
-      "fuel_type": {
-        "value": "petrol",
-        "label": "Benzyna"
-      },
-      "gearbox": {
-        "value": "manual",
-        "label": "Manualna"
-      },
-      "country_origin": {
-        "value": "pl",
-        "label": "Polska"
-      },
-      "mileage": {
-        "value": "53600",
-        "label": "53600 km"
-      },
-      "engine_capacity": {
-        "value": "1490",
-        "label": "1490 cm3"
-      },
-      "engine_power": {
-        "value": "125",
-        "label": "125 KM"
-      },
-      "model": {
-        "value": "corolla",
-        "label": "Corolla"
-      },
-      "version": {
-        "value": "ver-1-5-comfort",
-        "label": "1.5 Comfort"
-      },
-      "year": {
-        "value": "2022",
-        "label": "2022"
-      }
-    },
-    "countryOrigin": "pl",
-    "sourceUrl": "https://www.otomoto.pl/osobowe/toyota/corolla/krakow?search%5Bfilter_float_year%3Afrom%5D=2018&search%5Bfilter_float_year%3Ato%5D=2022&search%5Bfilter_float_price%3Afrom%5D=30000&search%5Bfilter_float_price%3Ato%5D=70000",
-    "pageIndex": 1,
-    "scrapedAt": "2026-11-29T22:20:42Z",
-    "marketMedianPrice": 65449,
-    "priceVsMarketPct": 2.22,
-    "marketCohortCount": 10,
-    "marketOutlier": false,
-    "belowMarket": false,
-    "bargainEligible": false,
-    "daysListed": 13,
-    "firstSeen": "2026-11-29T21:41:49Z",
-    "daysTracked": 0,
-    "previousPrice": 66900,
-    "priceChange": 0,
-    "priceChangePct": 0,
-    "firstSeenAt": "2026-11-29T21:41:49Z",
-    "daysToFirstList": 0
-  },
-  {
-    "id": "6151666559",
-    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-corolla-ID6IjLun.html",
-    "title": "Toyota Corolla 1.2 T Comfort",
-    "priceAmount": 64900,
-    "priceCurrency": "PLN",
-    "priceIsGross": true,
-    "make": "Toyota",
-    "makeSlug": "toyota",
-    "model": "Corolla",
-    "modelSlug": "corolla",
-    "version": "1.2 T Comfort",
-    "year": 2019,
-    "mileageKm": 31210,
-    "fuelType": "petrol",
-    "gearbox": "manual",
-    "engineCapacityCm3": 1197,
-    "enginePowerHp": 116,
-    "city": "Kraków",
-    "region": "Małopolskie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/pzwybbsmhesu-OTOMOTOPL/image;s=640x480",
-    "sellerType": "business",
-    "sellerId": "5973440",
-    "sellerName": "TOYOTA ROMANOWSKI KRAKÓW",
-    "sellerWebsite": "https://lexus-toyota.otomoto.pl",
-    "createdAt": "2026-11-13T07:51:22Z",
-    "shortDescription": "Salon PL: 1.2 T 116KM, Comfort",
-    "categoryId": 29,
-    "categoryCode": "osobowe",
-    "categoryName": "Osobowe",
-    "breadcrumbs": [
-      "Osobowe",
-      "Toyota",
-      "Corolla"
-    ],
-    "breadcrumbUrls": [
-      "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/toyota",
-      "https://www.otomoto.pl/osobowe/toyota/corolla"
-    ],
-    "verifiedCar": true,
-    "priceEvaluation": "within_market",
-    "promotionServices": [
-      "bump_up",
-      "export_olx",
-      "topads"
     ],
     "packages": [
       "Ultra"
     ],
     "sellerServices": [
       "financing",
-      "repair",
-      "fast-repair",
-      "tinsmith"
-    ],
-    "sellerUuid": "edea06b6-2151-4503-a555-1ef5837ba168",
-    "mainFeatures": [
-      "2019",
-      "31210 km",
-      "1197 cm3",
-      "Benzyna"
-    ],
-    "attributes": {
-      "make": {
-        "value": "toyota",
-        "label": "Toyota"
-      },
-      "fuel_type": {
-        "value": "petrol",
-        "label": "Benzyna"
-      },
-      "gearbox": {
-        "value": "manual",
-        "label": "Manualna"
-      },
-      "country_origin": {
-        "value": "pl",
-        "label": "Polska"
-      },
-      "mileage": {
-        "value": "31210",
-        "label": "31210 km"
-      },
-      "engine_capacity": {
-        "value": "1197",
-        "label": "1197 cm3"
-      },
-      "engine_power": {
-        "value": "116",
-        "label": "116 KM"
-      },
-      "model": {
-        "value": "corolla",
-        "label": "Corolla"
-      },
-      "version": {
-        "value": "ver-1-2-t-comfort",
-        "label": "1.2 T Comfort"
-      },
-      "year": {
-        "value": "2019",
-        "label": "2019"
-      }
-    },
-    "countryOrigin": "pl",
-    "sourceUrl": "https://www.otomoto.pl/osobowe/toyota/corolla/krakow?search%5Bfilter_float_year%3Afrom%5D=2018&search%5Bfilter_float_year%3Ato%5D=2022&search%5Bfilter_float_price%3Afrom%5D=30000&search%5Bfilter_float_price%3Ato%5D=70000",
-    "pageIndex": 1,
-    "scrapedAt": "2026-11-29T22:20:42Z",
-    "marketMedianPrice": 58000,
-    "priceVsMarketPct": 11.9,
-    "marketCohortCount": 5,
-    "marketOutlier": false,
-    "belowMarket": false,
-    "bargainEligible": false,
-    "daysListed": 16,
-    "firstSeen": "2026-11-29T21:41:49Z",
-    "daysTracked": 0,
-    "previousPrice": 64900,
-    "priceChange": 0,
-    "priceChangePct": 0,
-    "firstSeenAt": "2026-11-29T21:41:49Z",
-    "daysToFirstList": 0
-  },
-  {
-    "id": "6151910104",
-    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-corolla-ID6IkMQv.html",
-    "title": "Toyota Corolla",
-    "priceAmount": 58000,
-    "priceCurrency": "PLN",
-    "priceIsGross": true,
-    "make": "Toyota",
-    "makeSlug": "toyota",
-    "model": "Corolla",
-    "modelSlug": "corolla",
-    "version": null,
-    "year": 2019,
-    "mileageKm": 79384,
-    "fuelType": "petrol",
-    "gearbox": "manual",
-    "engineCapacityCm3": 1598,
-    "enginePowerHp": 132,
-    "city": "Kraków",
-    "region": "Małopolskie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/ux9zmmp7td063-OTOMOTOPL/image;s=640x480",
-    "sellerType": "business",
-    "sellerId": "10451822",
-    "sellerName": "AAA AUTO +19 000 sprawdzonych aut w ofercie ! Kredyt od 0% wkładu własnego",
-    "sellerWebsite": "https://aaaautokrakow.otomoto.pl",
-    "createdAt": "2026-11-27T08:21:19Z",
-    "shortDescription": "1.6 Valvematic Comfort , Salon Polska, 1. Właściciel, Serwis ASO,",
-    "categoryId": 29,
-    "categoryCode": "osobowe",
-    "categoryName": "Osobowe",
-    "breadcrumbs": [
-      "Osobowe",
-      "Toyota",
-      "Corolla"
-    ],
-    "breadcrumbUrls": [
-      "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/toyota",
-      "https://www.otomoto.pl/osobowe/toyota/corolla"
-    ],
-    "verifiedCar": false,
-    "priceEvaluation": "below_market",
-    "promotionServices": [
-      "export_olx"
-    ],
-    "packages": [
-      "Pro Plus"
-    ],
-    "sellerServices": [
-      "financing",
-      "itp",
+      "car-wash",
       "insurance",
       "home-delivery"
     ],
-    "sellerUuid": "21ee7edf-6ac1-4ab8-a793-800ed1fa1bf6",
+    "sellerUuid": "0489d8b0-fc0d-4ef9-9645-d029ad6dc0a1",
     "mainFeatures": [
       "2019",
-      "79384 km",
-      "1598 cm3",
+      "107317 km",
+      "1998 cm3",
       "Benzyna"
     ],
     "attributes": {
       "make": {
-        "value": "toyota",
-        "label": "Toyota"
+        "value": "bmw",
+        "label": "BMW"
       },
       "fuel_type": {
         "value": "petrol",
         "label": "Benzyna"
-      },
-      "gearbox": {
-        "value": "manual",
-        "label": "Manualna"
-      },
-      "country_origin": {
-        "value": "pl",
-        "label": "Polska"
-      },
-      "mileage": {
-        "value": "79384",
-        "label": "79384 km"
-      },
-      "engine_capacity": {
-        "value": "1598",
-        "label": "1598 cm3"
-      },
-      "engine_power": {
-        "value": "132",
-        "label": "132 KM"
-      },
-      "model": {
-        "value": "corolla",
-        "label": "Corolla"
-      },
-      "year": {
-        "value": "2019",
-        "label": "2019"
-      }
-    },
-    "countryOrigin": "pl",
-    "sourceUrl": "https://www.otomoto.pl/osobowe/toyota/corolla/krakow?search%5Bfilter_float_year%3Afrom%5D=2018&search%5Bfilter_float_year%3Ato%5D=2022&search%5Bfilter_float_price%3Afrom%5D=30000&search%5Bfilter_float_price%3Ato%5D=70000",
-    "pageIndex": 1,
-    "scrapedAt": "2026-11-29T22:20:42Z",
-    "marketMedianPrice": 58000,
-    "priceVsMarketPct": 0,
-    "marketCohortCount": 5,
-    "marketOutlier": false,
-    "belowMarket": false,
-    "bargainEligible": false,
-    "daysListed": 2,
-    "firstSeen": "2026-11-29T21:41:49Z",
-    "daysTracked": 0,
-    "previousPrice": 58000,
-    "priceChange": 0,
-    "priceChangePct": 0,
-    "firstSeenAt": "2026-11-29T21:41:49Z",
-    "daysToFirstList": 0
-  },
-  {
-    "id": "6151747660",
-    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-corolla-ID6Ik6As.html",
-    "title": "Toyota Corolla 1.8 Hybrid Active",
-    "priceAmount": 65899,
-    "priceCurrency": "PLN",
-    "priceIsGross": true,
-    "make": "Toyota",
-    "makeSlug": "toyota",
-    "model": "Corolla",
-    "modelSlug": "corolla",
-    "version": "1.8 Hybrid Active",
-    "year": 2022,
-    "mileageKm": 68817,
-    "fuelType": "hybrid",
-    "gearbox": "automatic",
-    "engineCapacityCm3": 1798,
-    "enginePowerHp": 122,
-    "city": "Modlniczka",
-    "region": "Małopolskie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/du70unq2c5691-OTOMOTOPL/image;s=640x480",
-    "sellerType": "business",
-    "sellerId": "4817553",
-    "sellerName": "Ayvens Kraków",
-    "sellerWebsite": "https://ayvens-krakow.otomoto.pl",
-    "createdAt": "2026-11-18T08:19:31Z",
-    "shortDescription": "Toyota Corolla 1 8 Hybrid 122 KM E Cvt Active",
-    "categoryId": 29,
-    "categoryCode": "osobowe",
-    "categoryName": "Osobowe",
-    "breadcrumbs": [
-      "Osobowe",
-      "Toyota",
-      "Corolla"
-    ],
-    "breadcrumbUrls": [
-      "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/toyota",
-      "https://www.otomoto.pl/osobowe/toyota/corolla"
-    ],
-    "verifiedCar": false,
-    "priceEvaluation": "below_market",
-    "invoiceIssued": true,
-    "promotionServices": [
-      "bump_up",
-      "export_olx"
-    ],
-    "sellerUuid": "c1ceeb13-50ac-4598-866e-35547e73de5c",
-    "mainFeatures": [
-      "2022",
-      "68817 km",
-      "1798 cm3",
-      "Hybryda"
-    ],
-    "attributes": {
-      "make": {
-        "value": "toyota",
-        "label": "Toyota"
-      },
-      "fuel_type": {
-        "value": "hybrid",
-        "label": "Hybryda"
       },
       "gearbox": {
         "value": "automatic",
@@ -598,73 +211,106 @@
         "label": "Polska"
       },
       "mileage": {
-        "value": "68817",
-        "label": "68817 km"
+        "value": "107317",
+        "label": "107317 km"
       },
       "engine_capacity": {
-        "value": "1798",
-        "label": "1798 cm3"
+        "value": "1998",
+        "label": "1998 cm3"
       },
       "engine_power": {
-        "value": "122",
-        "label": "122 KM"
+        "value": "258",
+        "label": "258 KM"
       },
       "model": {
-        "value": "corolla",
-        "label": "Corolla"
+        "value": "seria-3",
+        "label": "Seria 3"
       },
       "version": {
-        "value": "ver-1-8-hybrid-active",
-        "label": "1.8 Hybrid Active"
+        "value": "ver-330i-advantage",
+        "label": "330i Advantage"
       },
       "year": {
-        "value": "2022",
-        "label": "2022"
+        "value": "2019",
+        "label": "2019"
       }
     },
     "countryOrigin": "pl",
-    "sourceUrl": "https://www.otomoto.pl/osobowe/toyota/corolla/krakow?search%5Bfilter_float_year%3Afrom%5D=2018&search%5Bfilter_float_year%3Ato%5D=2022&search%5Bfilter_float_price%3Afrom%5D=30000&search%5Bfilter_float_price%3Ato%5D=70000",
+    "sourceUrl": "https://www.otomoto.pl/osobowe/bmw/seria-3/warszawa",
     "pageIndex": 1,
-    "scrapedAt": "2026-11-29T22:20:42Z",
-    "marketMedianPrice": 65899,
-    "priceVsMarketPct": 0,
-    "marketCohortCount": 13,
-    "marketOutlier": false,
-    "belowMarket": false,
-    "bargainEligible": false,
-    "daysListed": 11,
-    "firstSeen": "2026-11-25T00:09:12Z",
-    "daysTracked": 4,
-    "previousPrice": 65899,
-    "priceChange": 0,
-    "priceChangePct": 0,
-    "priceHistory7d": {
-      "asOf": "2026-11-29T22:20:42Z",
-      "points": [
-        {
-          "date": "2026-11-25",
-          "price": 69899
-        },
-        {
-          "date": "2026-11-29",
-          "price": 65899
-        }
-      ]
-    },
-    "observedPriceHistory": [
+    "scrapedAt": "2026-12-01T00:31:20Z",
+    "changeType": "new",
+    "firstSeenAt": "2026-12-01T00:31:20Z",
+    "lastSeenAt": "2026-12-01T00:31:20Z",
+    "daysOnMarket": 0,
+    "daysListed": 0,
+    "firstSeen": "2026-12-01T00:31:20Z",
+    "daysTracked": 0
+  },
+  {
+    "id": "6151812655",
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IknuL.html",
+    "title": "BMW Seria 3 325i",
+    "priceAmount": 16500,
+    "priceCurrency": "PLN",
+    "changeType": "removed",
+    "firstSeenAt": "2026-11-27T04:20:05Z",
+    "lastSeenAt": "2026-11-27T21:08:07Z",
+    "priceHistory": [
       {
-        "date": "2026-11-25",
-        "price": 69899,
-        "observedAt": "2026-11-25T00:09:12Z"
-      },
-      {
-        "date": "2026-11-29",
-        "price": 65899,
-        "observedAt": "2026-11-29T22:20:42Z"
+        "at": "2026-11-27T04:20:05Z",
+        "price": 16500
       }
     ],
-    "priceObservationsCount": 2,
-    "firstSeenAt": "2026-11-25T00:09:12Z",
-    "daysToFirstList": 4
+    "firstPrice": 16500,
+    "lowestPrice": 16500,
+    "priceDropPct": 0,
+    "daysOnMarket": 0,
+    "firstSeen": "2026-11-27T04:20:05Z",
+    "daysTracked": 0
+  },
+  {
+    "id": "6150834652",
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6Igh4v.html",
+    "title": "BMW Seria 3 320d",
+    "priceAmount": 100100,
+    "priceCurrency": "PLN",
+    "changeType": "removed",
+    "firstSeenAt": "2026-11-27T19:11:32Z",
+    "lastSeenAt": "2026-11-27T21:08:07Z",
+    "priceHistory": [
+      {
+        "at": "2026-11-27T19:11:32Z",
+        "price": 100100
+      }
+    ],
+    "firstPrice": 100100,
+    "lowestPrice": 100100,
+    "priceDropPct": 0,
+    "daysOnMarket": 0,
+    "firstSeen": "2026-11-27T19:11:32Z",
+    "daysTracked": 0
+  },
+  {
+    "id": "6151908152",
+    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IkMl2.html",
+    "title": "BMW Seria 3 316i",
+    "priceAmount": 33500,
+    "priceCurrency": "PLN",
+    "changeType": "removed",
+    "firstSeenAt": "2026-11-27T19:11:32Z",
+    "lastSeenAt": "2026-11-27T21:08:07Z",
+    "priceHistory": [
+      {
+        "at": "2026-11-27T19:11:32Z",
+        "price": 33500
+      }
+    ],
+    "firstPrice": 33500,
+    "lowestPrice": 33500,
+    "priceDropPct": 0,
+    "daysOnMarket": 0,
+    "firstSeen": "2026-11-27T19:11:32Z",
+    "daysTracked": 0
   }
 ]

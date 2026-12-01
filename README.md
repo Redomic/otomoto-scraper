@@ -60,7 +60,7 @@ Turn on `onlyBelowMarket` and the run returns only cars that are both under thei
 
 Set `priceDroppedOnly` on a daily task and each run returns only cars that actually got cheaper. In a two-run sample, an offer first seen at 87,900 PLN came back the next day at 83,900 PLN with `previousPrice: 87900`, `priceChange: -4000`, `priceChangePct: -4.55` and `daysTracked: 1`. A car we have tracked in an earlier run is also checked against our earliest price for it, so one that never got cheaper is not sent as a false alert just because it is new to your account. The run status records how many cars were checked and how many had no price cut.
 
-For a feed of newly listed cars, set `newWithinDays` to the number of days you care about, for example 7. The run keeps only cars our shared price history first saw in that window, so it works on your very first run instead of waiting for the Actor to build your own history. Every returned row's `firstSeen` falls inside the window, cars we have no first-sighting date for are left out, and the run status says how many cars were checked and dropped.
+For a feed of newly listed cars, set `newWithinDays` to the number of days you care about, for example 7. The run keeps only cars our shared price history first saw in that window, so it works on your very first run instead of waiting for the Actor to build your own history. Every returned row's `firstSeen` falls inside the window, cars we have no first-sighting date for are left out, and the run status says how many cars were checked and dropped. Like price-drop alerts, it keeps turning results pages until it has `maxItems` cars inside the window rather than stopping at the first page that has none.
 
 Business buyers need to know whether they can reclaim VAT. When Otomoto shows the badge, a row carries `invoiceIssued: true` for a seller who issues a VAT invoice (faktura VAT) and `vatIncluded: true` for a price that already includes VAT. Here is a real BMW from a search run with both badges:
 
@@ -382,48 +382,47 @@ Real rows from a recent run: [`sample.json`](sample.json) · [`sample.csv`](samp
 
 ```json
 {
-  "id": "6151836362",
-  "url": "https://www.otomoto.pl/osobowe/oferta/toyota-corolla-ID6IktF8.html",
-  "title": "Toyota Corolla 1.5 Comfort MS",
-  "priceAmount": 68900,
+  "id": "6151675450",
+  "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IjNNM.html",
+  "title": "BMW Seria 3 318d Advantage",
+  "priceAmount": 48900,
   "priceCurrency": "PLN",
   "priceIsGross": true,
-  "make": "Toyota",
-  "makeSlug": "toyota",
-  "model": "Corolla",
-  "modelSlug": "corolla",
-  "version": "1.5 Comfort MS",
-  "year": 2022,
-  "mileageKm": 96800,
-  "fuelType": "petrol",
+  "make": "BMW",
+  "makeSlug": "bmw",
+  "model": "Seria 3",
+  "modelSlug": "seria-3",
+  "version": "318d Advantage",
+  "year": 2017,
+  "mileageKm": 149286,
+  "fuelType": "diesel",
   "gearbox": "automatic",
-  "engineCapacityCm3": 1490,
-  "enginePowerHp": 125,
-  "city": "Myślenice",
-  "region": "Małopolskie",
-  "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/6j0vli57m5ih2-OTOMOTOPL/image;s=640x480",
+  "engineCapacityCm3": 1995,
+  "enginePowerHp": 150,
+  "city": "Warszawa",
+  "region": "Mazowieckie",
+  "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/25rtd01rykmp-OTOMOTOPL/image;s=640x480",
   "sellerType": "business",
-  "sellerId": "100218",
-  "sellerName": "Caroutlet DYNAMICA",
-  "sellerWebsite": "https://caroutlet.otomoto.pl",
-  "createdAt": "2026-11-23T12:08:13Z",
-  "shortDescription": "VAT 23% Comfort 1.5VVT-i 125KM CVT 2022 r., salon PL, I właściciel",
+  "sellerId": "2528073",
+  "sellerName": "Autohero Center Warszawa Młociny",
+  "sellerWebsite": "https://Autohero.otomoto.pl",
+  "createdAt": "2026-11-13T13:47:20Z",
+  "shortDescription": "GT Automat Nawigacja Tempomat PDC",
   "categoryId": 29,
   "categoryCode": "osobowe",
   "categoryName": "Osobowe",
   "breadcrumbs": [
     "Osobowe",
-    "Toyota",
-    "Corolla"
+    "BMW",
+    "Seria 3"
   ],
   "breadcrumbUrls": [
     "https://www.otomoto.pl/osobowe",
-    "https://www.otomoto.pl/osobowe/toyota",
-    "https://www.otomoto.pl/osobowe/toyota/corolla"
+    "https://www.otomoto.pl/osobowe/bmw",
+    "https://www.otomoto.pl/osobowe/bmw/seria-3"
   ],
   "verifiedCar": false,
-  "priceEvaluation": "within_market",
-  "invoiceIssued": true,
+  "priceEvaluation": "below_market",
   "promotionServices": [
     "topads",
     "bump_up",
@@ -434,112 +433,85 @@ Real rows from a recent run: [`sample.json`](sample.json) · [`sample.csv`](samp
   ],
   "sellerServices": [
     "financing",
-    "repair",
-    "fast-repair",
-    "tinsmith"
+    "insurance",
+    "home-delivery"
   ],
-  "sellerUuid": "c0eb3913-b44d-4856-a3bf-f217a0b1d1cb",
+  "sellerUuid": "2eea5963-272e-4810-9f4a-88e2dab6ee4b",
   "mainFeatures": [
-    "2022",
-    "96800 km",
-    "1490 cm3",
-    "Benzyna"
+    "2017",
+    "149286 km",
+    "1995 cm3",
+    "Diesel"
   ],
   "attributes": {
     "make": {
-      "value": "toyota",
-      "label": "Toyota"
+      "value": "bmw",
+      "label": "BMW"
     },
     "fuel_type": {
-      "value": "petrol",
-      "label": "Benzyna"
+      "value": "diesel",
+      "label": "Diesel"
     },
     "gearbox": {
       "value": "automatic",
       "label": "Automatyczna"
     },
     "country_origin": {
-      "value": "pl",
-      "label": "Polska"
+      "value": "b",
+      "label": "Belgia"
     },
     "mileage": {
-      "value": "96800",
-      "label": "96800 km"
+      "value": "149286",
+      "label": "149286 km"
     },
     "engine_capacity": {
-      "value": "1490",
-      "label": "1490 cm3"
+      "value": "1995",
+      "label": "1995 cm3"
     },
     "engine_power": {
-      "value": "125",
-      "label": "125 KM"
+      "value": "150",
+      "label": "150 KM"
     },
     "model": {
-      "value": "corolla",
-      "label": "Corolla"
+      "value": "seria-3",
+      "label": "Seria 3"
     },
     "version": {
-      "value": "ver-1-5-comfort-ms",
-      "label": "1.5 Comfort MS"
+      "value": "ver-318d-advantage",
+      "label": "318d Advantage"
     },
     "year": {
-      "value": "2022",
-      "label": "2022"
+      "value": "2017",
+      "label": "2017"
     }
   },
-  "countryOrigin": "pl",
-  "sourceUrl": "https://www.otomoto.pl/osobowe/toyota/corolla/krakow?search%5Bfilter_float_year%3Afrom%5D=2018&search%5Bfilter_float_year%3Ato%5D=2022&search%5Bfilter_float_price%3Afrom%5D=30000&search%5Bfilter_float_price%3Ato%5D=70000",
+  "countryOrigin": "be",
+  "sourceUrl": "https://www.otomoto.pl/osobowe/bmw/seria-3/warszawa",
   "pageIndex": 1,
-  "scrapedAt": "2026-11-29T22:20:42Z",
-  "marketMedianPrice": 59900,
-  "priceVsMarketPct": 15.03,
-  "marketCohortCount": 11,
-  "marketOutlier": false,
-  "belowMarket": false,
-  "bargainEligible": false,
-  "daysListed": 6,
-  "firstSeen": "2026-11-27T03:30:15Z",
-  "daysTracked": 2,
-  "previousPrice": 69300,
-  "priceChange": -400,
-  "priceChangePct": -0.58,
-  "priceHistory7d": {
-    "asOf": "2026-11-29T22:20:42Z",
-    "points": [
-      {
-        "date": "2026-11-27",
-        "price": 69300
-      },
-      {
-        "date": "2026-11-28",
-        "price": 69300
-      },
-      {
-        "date": "2026-11-29",
-        "price": 68900
-      }
-    ]
-  },
-  "observedPriceHistory": [
+  "scrapedAt": "2026-12-01T00:31:20Z",
+  "changeType": "changed",
+  "firstSeenAt": "2026-11-27T04:20:05Z",
+  "lastSeenAt": "2026-12-01T00:31:20Z",
+  "previousPriceAmount": 50000,
+  "previousPriceCurrency": "PLN",
+  "previousPriceEvaluation": "within_market",
+  "priceHistory": [
     {
-      "date": "2026-11-27",
-      "price": 69300,
-      "observedAt": "2026-11-27T03:30:15Z"
+      "at": "2026-11-27T04:20:05Z",
+      "price": 50000
     },
     {
-      "date": "2026-11-28",
-      "price": 69300,
-      "observedAt": "2026-11-28T00:00:00Z"
-    },
-    {
-      "date": "2026-11-29",
-      "price": 68900,
-      "observedAt": "2026-11-29T22:20:42Z"
+      "at": "2026-12-01T00:31:20Z",
+      "price": 48900
     }
   ],
-  "priceObservationsCount": 3,
-  "firstSeenAt": "2026-11-27T03:30:15Z",
-  "daysToFirstList": 2
+  "firstPrice": 50000,
+  "lowestPrice": 48900,
+  "priceDropPct": 2.2,
+  "daysOnMarket": 3,
+  "daysListed": 17,
+  "firstSeen": "2026-11-27T04:20:05Z",
+  "daysTracked": 3
 }
 ```
 
