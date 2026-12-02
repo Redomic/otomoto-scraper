@@ -106,101 +106,77 @@
     "countryOrigin": "be",
     "sourceUrl": "https://www.otomoto.pl/osobowe/bmw/seria-3/warszawa",
     "pageIndex": 1,
-    "scrapedAt": "2026-12-01T00:31:20Z",
-    "changeType": "changed",
-    "firstSeenAt": "2026-11-27T04:20:05Z",
-    "lastSeenAt": "2026-12-01T00:31:20Z",
-    "previousPriceAmount": 50000,
-    "previousPriceCurrency": "PLN",
-    "previousPriceEvaluation": "within_market",
-    "priceHistory": [
-      {
-        "at": "2026-11-27T04:20:05Z",
-        "price": 50000
-      },
-      {
-        "at": "2026-12-01T00:31:20Z",
-        "price": 48900
-      }
-    ],
-    "firstPrice": 50000,
-    "lowestPrice": 48900,
-    "priceDropPct": 2.2,
-    "daysOnMarket": 3,
-    "daysListed": 17,
-    "firstSeen": "2026-11-27T04:20:05Z",
-    "daysTracked": 3
+    "scrapedAt": "2026-12-01T20:47:19Z",
+    "changeType": "none",
+    "firstSeen": "2026-12-01T20:47:19Z",
+    "daysTracked": 0
   },
   {
-    "id": "6151975828",
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6Il3VA.html",
-    "title": "BMW Seria 3 330i Advantage",
-    "priceAmount": 119999,
+    "id": "6146996638",
+    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-c-hr-plus-ID6I0aD4.html",
+    "title": "Toyota C-HR+",
+    "priceAmount": 139141,
     "priceCurrency": "PLN",
     "priceIsGross": true,
-    "make": "BMW",
-    "makeSlug": "bmw",
-    "model": "Seria 3",
-    "modelSlug": "seria-3",
-    "version": "330i Advantage",
-    "year": 2019,
-    "mileageKm": 107317,
-    "fuelType": "petrol",
+    "make": "Toyota",
+    "makeSlug": "toyota",
+    "model": "C-HR+",
+    "modelSlug": "c-hr-plus",
+    "version": null,
+    "year": 2026,
+    "mileageKm": 1,
+    "fuelType": "electric",
     "gearbox": "automatic",
-    "engineCapacityCm3": 1998,
-    "enginePowerHp": 258,
-    "city": "Jawczyce",
-    "region": "Mazowieckie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/bwsxqim0s2gn2-OTOMOTOPL/image;s=640x480",
+    "engineCapacityCm3": null,
+    "enginePowerHp": 167,
+    "city": "Olsztyn",
+    "region": "Warmińsko-mazurskie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/kqe8ec1p5anv3-OTOMOTOPL/image;s=640x480",
     "sellerType": "business",
-    "sellerId": "13991051",
-    "sellerName": "AutoSearch - Budujemy lepszą motoryzację",
-    "sellerWebsite": "https://autosearch.otomoto.pl",
-    "createdAt": "2026-11-30T19:17:15Z",
-    "shortDescription": "30i, 258KM, Salon PL, II Wł, Bezwypadkowy, ASO, Harman, HeadUp, Szyber",
+    "sellerId": "11768137",
+    "sellerName": "FINCAR",
+    "sellerWebsite": "https://FINCAR.otomoto.pl",
+    "createdAt": "2026-12-01T13:39:15Z",
+    "shortDescription": "Nowy Model Toyota C-HR+ 57,7 KWh Style 2026 Od ręki",
     "categoryId": 29,
     "categoryCode": "osobowe",
     "categoryName": "Osobowe",
     "breadcrumbs": [
       "Osobowe",
-      "BMW",
-      "Seria 3"
+      "Toyota",
+      "C-HR+"
     ],
     "breadcrumbUrls": [
       "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/bmw",
-      "https://www.otomoto.pl/osobowe/bmw/seria-3"
+      "https://www.otomoto.pl/osobowe/toyota",
+      "https://www.otomoto.pl/osobowe/toyota/c-hr-plus"
     ],
     "verifiedCar": false,
-    "priceEvaluation": "above_market",
     "promotionServices": [
+      "bump_up",
       "topads",
       "export_olx"
     ],
     "packages": [
-      "Ultra"
+      "Pro Plus"
     ],
     "sellerServices": [
-      "financing",
-      "car-wash",
-      "insurance",
-      "home-delivery"
+      "financing"
     ],
-    "sellerUuid": "0489d8b0-fc0d-4ef9-9645-d029ad6dc0a1",
+    "sellerUuid": "fe72474e-abb0-4cce-9efb-c37c080f02ae",
     "mainFeatures": [
-      "2019",
-      "107317 km",
-      "1998 cm3",
-      "Benzyna"
+      "2026",
+      "1 km",
+      "Elektryczny"
     ],
     "attributes": {
       "make": {
-        "value": "bmw",
-        "label": "BMW"
+        "value": "toyota",
+        "label": "Toyota"
       },
       "fuel_type": {
-        "value": "petrol",
-        "label": "Benzyna"
+        "value": "electric",
+        "label": "Elektryczny"
       },
       "gearbox": {
         "value": "automatic",
@@ -211,106 +187,400 @@
         "label": "Polska"
       },
       "mileage": {
-        "value": "107317",
-        "label": "107317 km"
-      },
-      "engine_capacity": {
-        "value": "1998",
-        "label": "1998 cm3"
+        "value": "1",
+        "label": "1 km"
       },
       "engine_power": {
-        "value": "258",
-        "label": "258 KM"
+        "value": "167",
+        "label": "167 KM"
       },
       "model": {
-        "value": "seria-3",
-        "label": "Seria 3"
-      },
-      "version": {
-        "value": "ver-330i-advantage",
-        "label": "330i Advantage"
+        "value": "c-hr-plus",
+        "label": "C-HR+"
       },
       "year": {
-        "value": "2019",
-        "label": "2019"
+        "value": "2026",
+        "label": "2026"
       }
     },
     "countryOrigin": "pl",
-    "sourceUrl": "https://www.otomoto.pl/osobowe/bmw/seria-3/warszawa",
+    "sourceUrl": "https://www.otomoto.pl/osobowe/toyota",
     "pageIndex": 1,
-    "scrapedAt": "2026-12-01T00:31:20Z",
-    "changeType": "new",
-    "firstSeenAt": "2026-12-01T00:31:20Z",
-    "lastSeenAt": "2026-12-01T00:31:20Z",
-    "daysOnMarket": 0,
-    "daysListed": 0,
-    "firstSeen": "2026-12-01T00:31:20Z",
+    "scrapedAt": "2026-12-01T20:47:20Z",
+    "changeType": "none",
+    "firstSeen": "2026-12-01T20:47:20Z",
     "daysTracked": 0
   },
   {
-    "id": "6151812655",
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IknuL.html",
-    "title": "BMW Seria 3 325i",
-    "priceAmount": 16500,
+    "id": "6151771668",
+    "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IkcPG.html",
+    "title": "Volkswagen Golf",
+    "priceAmount": 37900,
     "priceCurrency": "PLN",
-    "changeType": "removed",
-    "firstSeenAt": "2026-11-27T04:20:05Z",
-    "lastSeenAt": "2026-11-27T21:08:07Z",
-    "priceHistory": [
-      {
-        "at": "2026-11-27T04:20:05Z",
-        "price": 16500
-      }
+    "priceIsGross": true,
+    "make": "Volkswagen",
+    "makeSlug": "volkswagen",
+    "model": "Golf",
+    "modelSlug": "golf",
+    "version": null,
+    "year": 2016,
+    "mileageKm": 100000,
+    "fuelType": "diesel",
+    "gearbox": "manual",
+    "engineCapacityCm3": 1600,
+    "enginePowerHp": 110,
+    "city": "Ostrów Mazowiecka",
+    "region": "Mazowieckie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/3xm3tt3fi7fd-OTOMOTOPL/image;s=640x480",
+    "sellerType": "business",
+    "sellerId": "71064",
+    "sellerName": "Micar",
+    "sellerWebsite": null,
+    "createdAt": "2026-11-19T13:22:22Z",
+    "shortDescription": "1,6TDI*110KM*Navi*100 tys km* Niemcy*Serwis*Parktronic",
+    "categoryId": 29,
+    "categoryCode": "osobowe",
+    "categoryName": "Osobowe",
+    "breadcrumbs": [
+      "Osobowe",
+      "Volkswagen",
+      "Golf"
     ],
-    "firstPrice": 16500,
-    "lowestPrice": 16500,
-    "priceDropPct": 0,
-    "daysOnMarket": 0,
-    "firstSeen": "2026-11-27T04:20:05Z",
-    "daysTracked": 0
+    "breadcrumbUrls": [
+      "https://www.otomoto.pl/osobowe",
+      "https://www.otomoto.pl/osobowe/volkswagen",
+      "https://www.otomoto.pl/osobowe/volkswagen/golf"
+    ],
+    "verifiedCar": false,
+    "priceEvaluation": "below_market",
+    "promotionServices": [
+      "export_olx",
+      "topads",
+      "bump_up"
+    ],
+    "sellerUuid": "461bb9de-0142-45e3-9895-3fa3554c41a5",
+    "mainFeatures": [
+      "2016",
+      "100000 km",
+      "1600 cm3",
+      "Diesel"
+    ],
+    "attributes": {
+      "make": {
+        "value": "volkswagen",
+        "label": "Volkswagen"
+      },
+      "fuel_type": {
+        "value": "diesel",
+        "label": "Diesel"
+      },
+      "gearbox": {
+        "value": "manual",
+        "label": "Manualna"
+      },
+      "country_origin": {
+        "value": "d",
+        "label": "Niemcy"
+      },
+      "mileage": {
+        "value": "100000",
+        "label": "100000 km"
+      },
+      "engine_capacity": {
+        "value": "1600",
+        "label": "1600 cm3"
+      },
+      "engine_power": {
+        "value": "110",
+        "label": "110 KM"
+      },
+      "model": {
+        "value": "golf",
+        "label": "Golf"
+      },
+      "year": {
+        "value": "2016",
+        "label": "2016"
+      }
+    },
+    "countryOrigin": "de",
+    "sourceUrl": "https://www.otomoto.pl/osobowe/volkswagen/golf?search%5Bfilter_float_price%3Ato%5D=40000&search%5Bfilter_enum_fuel_type%5D=diesel",
+    "pageIndex": 1,
+    "scrapedAt": "2026-12-01T20:47:32Z",
+    "daysListed": 12,
+    "firstSeen": "2026-12-01T20:47:32Z",
+    "daysTracked": 0,
+    "firstSeenAt": "2026-12-01T20:47:32Z",
+    "daysToFirstList": 0
   },
   {
-    "id": "6150834652",
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6Igh4v.html",
-    "title": "BMW Seria 3 320d",
-    "priceAmount": 100100,
+    "id": "6151190860",
+    "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IhLJO.html",
+    "title": "Volkswagen Golf 1.6 TDI BlueMotion Comfortline",
+    "priceAmount": 35899,
     "priceCurrency": "PLN",
-    "changeType": "removed",
-    "firstSeenAt": "2026-11-27T19:11:32Z",
-    "lastSeenAt": "2026-11-27T21:08:07Z",
-    "priceHistory": [
+    "priceIsGross": true,
+    "make": "Volkswagen",
+    "makeSlug": "volkswagen",
+    "model": "Golf",
+    "modelSlug": "golf",
+    "version": "1.6 TDI BlueMotion Comfortline",
+    "year": 2016,
+    "mileageKm": 204900,
+    "fuelType": "diesel",
+    "gearbox": "manual",
+    "engineCapacityCm3": 1598,
+    "enginePowerHp": 110,
+    "city": "Pińczów",
+    "region": "Świętokrzyskie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/dze2eu94cf9a1-OTOMOTOPL/image;s=640x480",
+    "sellerType": "business",
+    "sellerId": "13073456",
+    "sellerName": "PHU WILCAR",
+    "sellerWebsite": "https://phuwilcar.otomoto.pl",
+    "createdAt": "2026-11-16T16:26:26Z",
+    "shortDescription": "1.6TDI 110KM LIFT LED PDCx2 NAVI klima alu polecam",
+    "categoryId": 29,
+    "categoryCode": "osobowe",
+    "categoryName": "Osobowe",
+    "breadcrumbs": [
+      "Osobowe",
+      "Volkswagen",
+      "Golf"
+    ],
+    "breadcrumbUrls": [
+      "https://www.otomoto.pl/osobowe",
+      "https://www.otomoto.pl/osobowe/volkswagen",
+      "https://www.otomoto.pl/osobowe/volkswagen/golf"
+    ],
+    "verifiedCar": false,
+    "priceEvaluation": "within_market",
+    "promotionServices": [
+      "export_olx",
+      "topads",
+      "bump_up"
+    ],
+    "packages": [
+      "Pro Plus"
+    ],
+    "sellerServices": [
+      "financing",
+      "repair",
+      "fast-repair",
+      "car-wash"
+    ],
+    "sellerUuid": "1e4d67ff-5080-4ffe-bc90-b8d36ef0e02c",
+    "mainFeatures": [
+      "2016",
+      "204900 km",
+      "1598 cm3",
+      "Diesel"
+    ],
+    "attributes": {
+      "make": {
+        "value": "volkswagen",
+        "label": "Volkswagen"
+      },
+      "fuel_type": {
+        "value": "diesel",
+        "label": "Diesel"
+      },
+      "gearbox": {
+        "value": "manual",
+        "label": "Manualna"
+      },
+      "country_origin": {
+        "value": "b",
+        "label": "Belgia"
+      },
+      "mileage": {
+        "value": "204900",
+        "label": "204900 km"
+      },
+      "engine_capacity": {
+        "value": "1598",
+        "label": "1598 cm3"
+      },
+      "engine_power": {
+        "value": "110",
+        "label": "110 KM"
+      },
+      "model": {
+        "value": "golf",
+        "label": "Golf"
+      },
+      "version": {
+        "value": "ver-1-6-tdi-bluemotion-comfortline",
+        "label": "1.6 TDI BlueMotion Comfortline"
+      },
+      "year": {
+        "value": "2016",
+        "label": "2016"
+      }
+    },
+    "countryOrigin": "be",
+    "sourceUrl": "https://www.otomoto.pl/osobowe/volkswagen/golf?search%5Bfilter_float_price%3Ato%5D=40000&search%5Bfilter_enum_fuel_type%5D=diesel",
+    "pageIndex": 1,
+    "scrapedAt": "2026-12-01T20:47:32Z",
+    "daysListed": 15,
+    "firstSeen": "2026-11-26T23:55:04Z",
+    "daysTracked": 4,
+    "previousPrice": 35899,
+    "priceChange": 0,
+    "priceChangePct": 0,
+    "priceHistory7d": {
+      "asOf": "2026-12-01T20:47:32Z",
+      "points": [
+        {
+          "date": "2026-11-26",
+          "price": 35899
+        },
+        {
+          "date": "2026-11-29",
+          "price": 35899
+        },
+        {
+          "date": "2026-12-01",
+          "price": 35899
+        }
+      ]
+    },
+    "observedPriceHistory": [
       {
-        "at": "2026-11-27T19:11:32Z",
-        "price": 100100
+        "date": "2026-11-26",
+        "price": 35899,
+        "observedAt": "2026-11-26T23:55:04Z"
+      },
+      {
+        "date": "2026-11-29",
+        "price": 35899,
+        "observedAt": "2026-11-29T00:00:00Z"
+      },
+      {
+        "date": "2026-12-01",
+        "price": 35899,
+        "observedAt": "2026-12-01T20:47:32Z"
       }
     ],
-    "firstPrice": 100100,
-    "lowestPrice": 100100,
-    "priceDropPct": 0,
-    "daysOnMarket": 0,
-    "firstSeen": "2026-11-27T19:11:32Z",
-    "daysTracked": 0
+    "priceObservationsCount": 3,
+    "firstSeenAt": "2026-11-26T23:55:04Z",
+    "daysToFirstList": 5
   },
   {
-    "id": "6151908152",
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IkMl2.html",
-    "title": "BMW Seria 3 316i",
-    "priceAmount": 33500,
+    "id": "6151754217",
+    "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6Ik8id.html",
+    "title": "Volkswagen Golf GTD 2.0 TDI SCR DSG",
+    "priceAmount": 39900,
     "priceCurrency": "PLN",
-    "changeType": "removed",
-    "firstSeenAt": "2026-11-27T19:11:32Z",
-    "lastSeenAt": "2026-11-27T21:08:07Z",
-    "priceHistory": [
-      {
-        "at": "2026-11-27T19:11:32Z",
-        "price": 33500
-      }
+    "priceIsGross": true,
+    "make": "Volkswagen",
+    "makeSlug": "volkswagen",
+    "model": "Golf",
+    "modelSlug": "golf",
+    "version": "GTD 2.0 TDI SCR DSG",
+    "year": 2013,
+    "mileageKm": 256865,
+    "fuelType": "diesel",
+    "gearbox": "automatic",
+    "engineCapacityCm3": 1968,
+    "enginePowerHp": 184,
+    "city": "Podborze",
+    "region": "Mazowieckie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/s0j655wc6bnf2-OTOMOTOPL/image;s=640x480",
+    "sellerType": "business",
+    "sellerId": "18750123",
+    "sellerName": "WK MOTORS",
+    "sellerWebsite": "https://wkmotors.otomoto.pl",
+    "createdAt": "2026-11-18T12:55:01Z",
+    "shortDescription": "*GTD*Automat*Dynaudio*Radar*Keyless*Led*Bi-Xenon*Climatronik*FULL",
+    "categoryId": 29,
+    "categoryCode": "osobowe",
+    "categoryName": "Osobowe",
+    "breadcrumbs": [
+      "Osobowe",
+      "Volkswagen",
+      "Golf"
     ],
-    "firstPrice": 33500,
-    "lowestPrice": 33500,
-    "priceDropPct": 0,
-    "daysOnMarket": 0,
-    "firstSeen": "2026-11-27T19:11:32Z",
-    "daysTracked": 0
+    "breadcrumbUrls": [
+      "https://www.otomoto.pl/osobowe",
+      "https://www.otomoto.pl/osobowe/volkswagen",
+      "https://www.otomoto.pl/osobowe/volkswagen/golf"
+    ],
+    "verifiedCar": false,
+    "priceEvaluation": "within_market",
+    "promotionServices": [
+      "export_olx",
+      "topads",
+      "bump_up"
+    ],
+    "packages": [
+      "Ultra"
+    ],
+    "sellerServices": [
+      "financing",
+      "towing",
+      "home-delivery"
+    ],
+    "sellerUuid": "8fd18f9f-5251-489c-b64b-0ab45cce323a",
+    "mainFeatures": [
+      "2013",
+      "256865 km",
+      "1968 cm3",
+      "Diesel"
+    ],
+    "attributes": {
+      "make": {
+        "value": "volkswagen",
+        "label": "Volkswagen"
+      },
+      "fuel_type": {
+        "value": "diesel",
+        "label": "Diesel"
+      },
+      "gearbox": {
+        "value": "automatic",
+        "label": "Automatyczna"
+      },
+      "country_origin": {
+        "value": "d",
+        "label": "Niemcy"
+      },
+      "mileage": {
+        "value": "256865",
+        "label": "256865 km"
+      },
+      "engine_capacity": {
+        "value": "1968",
+        "label": "1968 cm3"
+      },
+      "engine_power": {
+        "value": "184",
+        "label": "184 KM"
+      },
+      "model": {
+        "value": "golf",
+        "label": "Golf"
+      },
+      "version": {
+        "value": "ver-gtd-2-0-tdi-scr-dsg",
+        "label": "GTD 2.0 TDI SCR DSG"
+      },
+      "year": {
+        "value": "2013",
+        "label": "2013"
+      }
+    },
+    "countryOrigin": "de",
+    "sourceUrl": "https://www.otomoto.pl/osobowe/volkswagen/golf?search%5Bfilter_float_price%3Ato%5D=40000&search%5Bfilter_enum_fuel_type%5D=diesel",
+    "pageIndex": 1,
+    "scrapedAt": "2026-12-01T20:47:32Z",
+    "daysListed": 13,
+    "firstSeen": "2026-11-18T18:41:16Z",
+    "daysTracked": 13,
+    "previousPrice": 39900,
+    "priceChange": 0,
+    "priceChangePct": 0,
+    "firstSeenAt": "2026-12-01T00:31:38Z",
+    "daysToFirstList": 0
   }
 ]

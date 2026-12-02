@@ -118,6 +118,17 @@ Detail mode also gives a dealer's opening hours in `sellerWorkingHours`, so you 
 
 The badges and address are left out when the seller publishes none, and private sellers stay unnamed.
 
+Set `includeSellerPhone` and a dealer's detail row also returns `sellerPhones`, the business numbers the dealer publishes on the offer page (Otomoto shows them once you click "Pokaż numer"; we read the same published data, no extra request, no login). Real output from a Kraków dealer:
+
+```json
+{
+  "sellerName": "INTERAUTO KRAKÓW KOCMYRZOWSKA",
+  "sellerPhones": ["669 009 076"]
+}
+```
+
+A seller who lists several numbers returns them all, e.g. `["664 102 040", "664 102 020", "664 102 025"]`. Private sellers never get the field: their number is a person's phone. It is also left out when Otomoto publishes no number or nothing readable, grouped under `seller.phones` in `nested` output. Phone numbers embedded in description text are still removed from `description`.
+
 Every row also carries `sellerUuid`, Otomoto's stable identifier for the seller. A dealer keeps the same UUID when they rename their business or edit their profile, so you can group every car they list into one inventory — in search results, on an offer page and on their dealer inventory page. It is left off where Otomoto publishes none. Here is that same dealer's row:
 
 ```json
@@ -488,30 +499,10 @@ Real rows from a recent run: [`sample.json`](sample.json) · [`sample.csv`](samp
   "countryOrigin": "be",
   "sourceUrl": "https://www.otomoto.pl/osobowe/bmw/seria-3/warszawa",
   "pageIndex": 1,
-  "scrapedAt": "2026-12-01T00:31:20Z",
-  "changeType": "changed",
-  "firstSeenAt": "2026-11-27T04:20:05Z",
-  "lastSeenAt": "2026-12-01T00:31:20Z",
-  "previousPriceAmount": 50000,
-  "previousPriceCurrency": "PLN",
-  "previousPriceEvaluation": "within_market",
-  "priceHistory": [
-    {
-      "at": "2026-11-27T04:20:05Z",
-      "price": 50000
-    },
-    {
-      "at": "2026-12-01T00:31:20Z",
-      "price": 48900
-    }
-  ],
-  "firstPrice": 50000,
-  "lowestPrice": 48900,
-  "priceDropPct": 2.2,
-  "daysOnMarket": 3,
-  "daysListed": 17,
-  "firstSeen": "2026-11-27T04:20:05Z",
-  "daysTracked": 3
+  "scrapedAt": "2026-12-01T20:47:19Z",
+  "changeType": "none",
+  "firstSeen": "2026-12-01T20:47:19Z",
+  "daysTracked": 0
 }
 ```
 
