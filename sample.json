@@ -1,586 +1,482 @@
 [
   {
-    "id": "6151675450",
-    "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IjNNM.html",
-    "title": "BMW Seria 3 318d Advantage",
-    "priceAmount": 48900,
+    "id": "6151744015",
+    "url": "https://www.otomoto.pl/ciezarowe/oferta/man-tgs-18-360-hydrodrive-4x4-smieciarka-faun-ID6Ik5DF.html",
+    "title": "MAN TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
+    "priceAmount": 102582,
     "priceCurrency": "PLN",
-    "priceIsGross": true,
-    "make": "BMW",
-    "makeSlug": "bmw",
-    "model": "Seria 3",
-    "modelSlug": "seria-3",
-    "version": "318d Advantage",
-    "year": 2017,
-    "mileageKm": 149286,
-    "fuelType": "diesel",
-    "gearbox": "automatic",
-    "engineCapacityCm3": 1995,
-    "enginePowerHp": 150,
-    "city": "Warszawa",
-    "region": "Mazowieckie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/25rtd01rykmp-OTOMOTOPL/image;s=640x480",
-    "sellerType": "business",
-    "sellerId": "2528073",
-    "sellerName": "Autohero Center Warszawa Młociny",
-    "sellerWebsite": "https://Autohero.otomoto.pl",
-    "createdAt": "2026-11-13T13:47:20Z",
-    "shortDescription": "GT Automat Nawigacja Tempomat PDC",
-    "categoryId": 29,
-    "categoryCode": "osobowe",
-    "categoryName": "Osobowe",
-    "breadcrumbs": [
-      "Osobowe",
-      "BMW",
-      "Seria 3"
-    ],
-    "breadcrumbUrls": [
-      "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/bmw",
-      "https://www.otomoto.pl/osobowe/bmw/seria-3"
-    ],
-    "verifiedCar": false,
-    "priceEvaluation": "below_market",
-    "promotionServices": [
-      "topads",
-      "bump_up",
-      "export_olx"
-    ],
-    "packages": [
-      "Pro Plus"
-    ],
-    "sellerServices": [
-      "financing",
-      "insurance",
-      "home-delivery"
-    ],
-    "sellerUuid": "2eea5963-272e-4810-9f4a-88e2dab6ee4b",
-    "mainFeatures": [
-      "2017",
-      "149286 km",
-      "1995 cm3",
-      "Diesel"
-    ],
-    "attributes": {
-      "make": {
-        "value": "bmw",
-        "label": "BMW"
-      },
-      "fuel_type": {
-        "value": "diesel",
-        "label": "Diesel"
-      },
-      "gearbox": {
-        "value": "automatic",
-        "label": "Automatyczna"
-      },
-      "country_origin": {
-        "value": "b",
-        "label": "Belgia"
-      },
-      "mileage": {
-        "value": "149286",
-        "label": "149286 km"
-      },
-      "engine_capacity": {
-        "value": "1995",
-        "label": "1995 cm3"
-      },
-      "engine_power": {
-        "value": "150",
-        "label": "150 KM"
-      },
-      "model": {
-        "value": "seria-3",
-        "label": "Seria 3"
-      },
-      "version": {
-        "value": "ver-318d-advantage",
-        "label": "318d Advantage"
-      },
-      "year": {
-        "value": "2017",
-        "label": "2017"
-      }
-    },
-    "countryOrigin": "be",
-    "sourceUrl": "https://www.otomoto.pl/osobowe/bmw/seria-3/warszawa",
-    "pageIndex": 1,
-    "scrapedAt": "2026-12-01T20:47:19Z",
-    "changeType": "none",
-    "firstSeen": "2026-12-01T20:47:19Z",
-    "daysTracked": 0
-  },
-  {
-    "id": "6146996638",
-    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-c-hr-plus-ID6I0aD4.html",
-    "title": "Toyota C-HR+",
-    "priceAmount": 139141,
-    "priceCurrency": "PLN",
-    "priceIsGross": true,
-    "make": "Toyota",
-    "makeSlug": "toyota",
-    "model": "C-HR+",
-    "modelSlug": "c-hr-plus",
+    "priceIsGross": false,
+    "make": "MAN",
+    "makeSlug": "man",
+    "model": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
+    "modelSlug": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
     "version": null,
-    "year": 2026,
-    "mileageKm": 1,
-    "fuelType": "electric",
-    "gearbox": "automatic",
-    "engineCapacityCm3": null,
-    "enginePowerHp": 167,
-    "city": "Olsztyn",
-    "region": "Warmińsko-mazurskie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/kqe8ec1p5anv3-OTOMOTOPL/image;s=640x480",
-    "sellerType": "business",
-    "sellerId": "11768137",
-    "sellerName": "FINCAR",
-    "sellerWebsite": "https://FINCAR.otomoto.pl",
-    "createdAt": "2026-12-01T13:39:15Z",
-    "shortDescription": "Nowy Model Toyota C-HR+ 57,7 KWh Style 2026 Od ręki",
-    "categoryId": 29,
-    "categoryCode": "osobowe",
-    "categoryName": "Osobowe",
-    "breadcrumbs": [
-      "Osobowe",
-      "Toyota",
-      "C-HR+"
-    ],
-    "breadcrumbUrls": [
-      "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/toyota",
-      "https://www.otomoto.pl/osobowe/toyota/c-hr-plus"
-    ],
-    "verifiedCar": false,
-    "promotionServices": [
-      "bump_up",
-      "topads",
-      "export_olx"
-    ],
-    "packages": [
-      "Pro Plus"
-    ],
-    "sellerServices": [
-      "financing"
-    ],
-    "sellerUuid": "fe72474e-abb0-4cce-9efb-c37c080f02ae",
-    "mainFeatures": [
-      "2026",
-      "1 km",
-      "Elektryczny"
-    ],
-    "attributes": {
-      "make": {
-        "value": "toyota",
-        "label": "Toyota"
-      },
-      "fuel_type": {
-        "value": "electric",
-        "label": "Elektryczny"
-      },
-      "gearbox": {
-        "value": "automatic",
-        "label": "Automatyczna"
-      },
-      "country_origin": {
-        "value": "pl",
-        "label": "Polska"
-      },
-      "mileage": {
-        "value": "1",
-        "label": "1 km"
-      },
-      "engine_power": {
-        "value": "167",
-        "label": "167 KM"
-      },
-      "model": {
-        "value": "c-hr-plus",
-        "label": "C-HR+"
-      },
-      "year": {
-        "value": "2026",
-        "label": "2026"
-      }
-    },
-    "countryOrigin": "pl",
-    "sourceUrl": "https://www.otomoto.pl/osobowe/toyota",
-    "pageIndex": 1,
-    "scrapedAt": "2026-12-01T20:47:20Z",
-    "changeType": "none",
-    "firstSeen": "2026-12-01T20:47:20Z",
-    "daysTracked": 0
-  },
-  {
-    "id": "6151771668",
-    "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IkcPG.html",
-    "title": "Volkswagen Golf",
-    "priceAmount": 37900,
-    "priceCurrency": "PLN",
-    "priceIsGross": true,
-    "make": "Volkswagen",
-    "makeSlug": "volkswagen",
-    "model": "Golf",
-    "modelSlug": "golf",
-    "version": null,
-    "year": 2016,
-    "mileageKm": 100000,
+    "year": 2011,
+    "mileageKm": 147613,
     "fuelType": "diesel",
-    "gearbox": "manual",
-    "engineCapacityCm3": 1600,
-    "enginePowerHp": 110,
-    "city": "Ostrów Mazowiecka",
-    "region": "Mazowieckie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/3xm3tt3fi7fd-OTOMOTOPL/image;s=640x480",
+    "gearbox": null,
+    "engineCapacityCm3": 10518,
+    "enginePowerHp": 360,
+    "city": "Mąkowarsko",
+    "region": "Kujawsko-pomorskie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/2fykrlhq6vhb-OTOMOTOPL/image;s=640x480",
     "sellerType": "business",
-    "sellerId": "71064",
-    "sellerName": "Micar",
+    "sellerId": "15311955",
+    "sellerName": "Gruchała",
     "sellerWebsite": null,
-    "createdAt": "2026-11-19T13:22:22Z",
-    "shortDescription": "1,6TDI*110KM*Navi*100 tys km* Niemcy*Serwis*Parktronic",
-    "categoryId": 29,
-    "categoryCode": "osobowe",
-    "categoryName": "Osobowe",
+    "createdAt": "2026-11-17T21:15:22Z",
+    "shortDescription": "MAN TGS 18.360 / HYDRODRIVE 4x4 / Śmieciarka Faun Dwuosiowa",
+    "categoryId": 91,
+    "categoryCode": "ciezarowe",
+    "categoryName": "Ciężarowe",
     "breadcrumbs": [
-      "Osobowe",
-      "Volkswagen",
-      "Golf"
+      "Ciężarowe",
+      "MAN",
+      "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN"
     ],
     "breadcrumbUrls": [
-      "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/volkswagen",
-      "https://www.otomoto.pl/osobowe/volkswagen/golf"
+      "https://www.otomoto.pl/ciezarowe",
+      "https://www.otomoto.pl/ciezarowe/man",
+      "https://www.otomoto.pl/ciezarowe/man/TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN"
     ],
-    "verifiedCar": false,
-    "priceEvaluation": "below_market",
+    "invoiceIssued": true,
+    "vatIncluded": true,
     "promotionServices": [
-      "export_olx",
       "topads",
-      "bump_up"
+      "bump_up",
+      "export_olx"
     ],
-    "sellerUuid": "461bb9de-0142-45e3-9895-3fa3554c41a5",
+    "promoted": true,
+    "sellerUuid": "9882e81a-4620-434e-89e3-c90d9ade7d64",
     "mainFeatures": [
-      "2016",
-      "100000 km",
-      "1600 cm3",
+      "2011",
+      "147613 km",
+      "10518 cm3",
       "Diesel"
     ],
     "attributes": {
       "make": {
-        "value": "volkswagen",
-        "label": "Volkswagen"
+        "value": "man",
+        "label": "MAN"
       },
       "fuel_type": {
         "value": "diesel",
         "label": "Diesel"
       },
-      "gearbox": {
-        "value": "manual",
-        "label": "Manualna"
-      },
-      "country_origin": {
-        "value": "d",
-        "label": "Niemcy"
-      },
       "mileage": {
-        "value": "100000",
-        "label": "100000 km"
+        "value": "147613",
+        "label": "147613 km"
       },
       "engine_capacity": {
-        "value": "1600",
-        "label": "1600 cm3"
+        "value": "10518",
+        "label": "10518 cm3"
       },
       "engine_power": {
-        "value": "110",
-        "label": "110 KM"
+        "value": "360",
+        "label": "360 KM"
       },
       "model": {
-        "value": "golf",
-        "label": "Golf"
+        "value": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
+        "label": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN"
       },
       "year": {
-        "value": "2016",
-        "label": "2016"
+        "value": "2011",
+        "label": "2011"
       }
     },
-    "countryOrigin": "de",
-    "sourceUrl": "https://www.otomoto.pl/osobowe/volkswagen/golf?search%5Bfilter_float_price%3Ato%5D=40000&search%5Bfilter_enum_fuel_type%5D=diesel",
+    "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
     "pageIndex": 1,
-    "scrapedAt": "2026-12-01T20:47:32Z",
-    "daysListed": 12,
-    "firstSeen": "2026-12-01T20:47:32Z",
-    "daysTracked": 0,
-    "firstSeenAt": "2026-12-01T20:47:32Z",
+    "scrapedAt": "2026-12-03T01:09:26Z",
+    "daysListed": 15,
+    "firstSeen": "2026-11-17T22:00:05Z",
+    "daysTracked": 15,
+    "previousPrice": 102582,
+    "priceChange": 0,
+    "priceChangePct": 0,
+    "firstSeenAt": "2026-12-03T00:20:19Z",
     "daysToFirstList": 0
   },
   {
-    "id": "6151190860",
-    "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IhLJO.html",
-    "title": "Volkswagen Golf 1.6 TDI BlueMotion Comfortline",
-    "priceAmount": 35899,
+    "id": "6151895193",
+    "url": "https://www.otomoto.pl/ciezarowe/oferta/man-man-41-440-tgs-6x6-hds-kran-hiab-322-ep-5-hipro-energetyka-sprowadzony-ID6IkIY1.html",
+    "title": "MAN * MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 EP-5 HIPRO * Energetyka * Sprowadzony *",
+    "priceAmount": 417000,
     "priceCurrency": "PLN",
     "priceIsGross": true,
-    "make": "Volkswagen",
-    "makeSlug": "volkswagen",
-    "model": "Golf",
-    "modelSlug": "golf",
-    "version": "1.6 TDI BlueMotion Comfortline",
-    "year": 2016,
-    "mileageKm": 204900,
+    "make": "MAN",
+    "makeSlug": "man",
+    "model": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 EP-5 HIPRO * Energetyka * Sprowadzony *",
+    "modelSlug": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 EP-5 HIPRO * Energetyka * Sprowadzony *",
+    "version": null,
+    "year": 2012,
+    "mileageKm": 325000,
     "fuelType": "diesel",
-    "gearbox": "manual",
-    "engineCapacityCm3": 1598,
-    "enginePowerHp": 110,
-    "city": "Pińczów",
-    "region": "Świętokrzyskie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/dze2eu94cf9a1-OTOMOTOPL/image;s=640x480",
+    "gearbox": null,
+    "engineCapacityCm3": null,
+    "enginePowerHp": 440,
+    "city": "Podegrodzie",
+    "region": "Małopolskie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/km26wf7tvxoh1-OTOMOTOPL/image;s=640x480",
     "sellerType": "business",
-    "sellerId": "13073456",
-    "sellerName": "PHU WILCAR",
-    "sellerWebsite": "https://phuwilcar.otomoto.pl",
-    "createdAt": "2026-11-16T16:26:26Z",
-    "shortDescription": "1.6TDI 110KM LIFT LED PDCx2 NAVI klima alu polecam",
-    "categoryId": 29,
-    "categoryCode": "osobowe",
-    "categoryName": "Osobowe",
+    "sellerId": "108526",
+    "sellerName": "PHU DYREK",
+    "sellerWebsite": "https://autodyrek.otomoto.pl",
+    "createdAt": "2026-11-26T20:31:47Z",
+    "shortDescription": "Hiab Palfinger Fassi",
+    "categoryId": 87,
+    "categoryCode": "ciezarowe",
+    "categoryName": "Ciężarowe",
     "breadcrumbs": [
-      "Osobowe",
-      "Volkswagen",
-      "Golf"
+      "Ciężarowe",
+      "MAN",
+      "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 EP-5 HIPRO * Energetyka * Sprowadzony *"
     ],
     "breadcrumbUrls": [
-      "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/volkswagen",
-      "https://www.otomoto.pl/osobowe/volkswagen/golf"
+      "https://www.otomoto.pl/ciezarowe",
+      "https://www.otomoto.pl/ciezarowe/man",
+      "https://www.otomoto.pl/ciezarowe/man/* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 EP-5 HIPRO * Energetyka * Sprowadzony *"
     ],
-    "verifiedCar": false,
-    "priceEvaluation": "within_market",
+    "invoiceIssued": true,
     "promotionServices": [
-      "export_olx",
       "topads",
+      "export_olx",
       "bump_up"
     ],
+    "promoted": true,
     "packages": [
-      "Pro Plus"
+      "Ultra"
     ],
-    "sellerServices": [
-      "financing",
-      "repair",
-      "fast-repair",
-      "car-wash"
-    ],
-    "sellerUuid": "1e4d67ff-5080-4ffe-bc90-b8d36ef0e02c",
+    "sellerUuid": "1056d894-c39e-4e41-840f-4501be264c13",
     "mainFeatures": [
-      "2016",
-      "204900 km",
-      "1598 cm3",
+      "2012",
+      "325000 km",
       "Diesel"
     ],
     "attributes": {
       "make": {
-        "value": "volkswagen",
-        "label": "Volkswagen"
+        "value": "man",
+        "label": "MAN"
       },
       "fuel_type": {
         "value": "diesel",
         "label": "Diesel"
       },
-      "gearbox": {
-        "value": "manual",
-        "label": "Manualna"
-      },
-      "country_origin": {
-        "value": "b",
-        "label": "Belgia"
-      },
       "mileage": {
-        "value": "204900",
-        "label": "204900 km"
-      },
-      "engine_capacity": {
-        "value": "1598",
-        "label": "1598 cm3"
+        "value": "325000",
+        "label": "325000 km"
       },
       "engine_power": {
-        "value": "110",
-        "label": "110 KM"
+        "value": "440",
+        "label": "440 KM"
       },
       "model": {
-        "value": "golf",
-        "label": "Golf"
-      },
-      "version": {
-        "value": "ver-1-6-tdi-bluemotion-comfortline",
-        "label": "1.6 TDI BlueMotion Comfortline"
+        "value": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 EP-5 HIPRO * Energetyka * Sprowadzony *",
+        "label": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 EP-5 HIPRO * Energetyka * Sprowadzony *"
       },
       "year": {
-        "value": "2016",
-        "label": "2016"
+        "value": "2012",
+        "label": "2012"
       }
     },
-    "countryOrigin": "be",
-    "sourceUrl": "https://www.otomoto.pl/osobowe/volkswagen/golf?search%5Bfilter_float_price%3Ato%5D=40000&search%5Bfilter_enum_fuel_type%5D=diesel",
+    "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
     "pageIndex": 1,
-    "scrapedAt": "2026-12-01T20:47:32Z",
-    "daysListed": 15,
-    "firstSeen": "2026-11-26T23:55:04Z",
-    "daysTracked": 4,
-    "previousPrice": 35899,
+    "scrapedAt": "2026-12-03T01:09:26Z",
+    "daysListed": 6,
+    "firstSeen": "2026-11-26T21:27:22Z",
+    "daysTracked": 6,
+    "previousPrice": 417000,
     "priceChange": 0,
     "priceChangePct": 0,
-    "priceHistory7d": {
-      "asOf": "2026-12-01T20:47:32Z",
-      "points": [
-        {
-          "date": "2026-11-26",
-          "price": 35899
-        },
-        {
-          "date": "2026-11-29",
-          "price": 35899
-        },
-        {
-          "date": "2026-12-01",
-          "price": 35899
-        }
-      ]
-    },
-    "observedPriceHistory": [
-      {
-        "date": "2026-11-26",
-        "price": 35899,
-        "observedAt": "2026-11-26T23:55:04Z"
-      },
-      {
-        "date": "2026-11-29",
-        "price": 35899,
-        "observedAt": "2026-11-29T00:00:00Z"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 35899,
-        "observedAt": "2026-12-01T20:47:32Z"
-      }
-    ],
-    "priceObservationsCount": 3,
-    "firstSeenAt": "2026-11-26T23:55:04Z",
-    "daysToFirstList": 5
+    "firstSeenAt": "2026-12-03T00:20:19Z",
+    "daysToFirstList": 0
   },
   {
-    "id": "6151754217",
-    "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6Ik8id.html",
-    "title": "Volkswagen Golf GTD 2.0 TDI SCR DSG",
-    "priceAmount": 39900,
+    "id": "6151894567",
+    "url": "https://www.otomoto.pl/ciezarowe/oferta/man-man-41-440-tgs-6x6-hds-kran-hiab-322-e-8-hipro-energetyka-sprowadzony-ID6IkINW.html",
+    "title": "MAN * MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 E-8 HIPRO * Energetyka * Sprowadzony *",
+    "priceAmount": 329000,
     "priceCurrency": "PLN",
     "priceIsGross": true,
-    "make": "Volkswagen",
-    "makeSlug": "volkswagen",
-    "model": "Golf",
-    "modelSlug": "golf",
-    "version": "GTD 2.0 TDI SCR DSG",
-    "year": 2013,
-    "mileageKm": 256865,
+    "make": "MAN",
+    "makeSlug": "man",
+    "model": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 E-8 HIPRO * Energetyka * Sprowadzony *",
+    "modelSlug": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 E-8 HIPRO * Energetyka * Sprowadzony *",
+    "version": null,
+    "year": 2009,
+    "mileageKm": 330000,
     "fuelType": "diesel",
-    "gearbox": "automatic",
-    "engineCapacityCm3": 1968,
-    "enginePowerHp": 184,
-    "city": "Podborze",
-    "region": "Mazowieckie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/s0j655wc6bnf2-OTOMOTOPL/image;s=640x480",
+    "gearbox": null,
+    "engineCapacityCm3": null,
+    "enginePowerHp": 440,
+    "city": "Podegrodzie",
+    "region": "Małopolskie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/w5nurrjpvex1-OTOMOTOPL/image;s=640x480",
     "sellerType": "business",
-    "sellerId": "18750123",
-    "sellerName": "WK MOTORS",
-    "sellerWebsite": "https://wkmotors.otomoto.pl",
-    "createdAt": "2026-11-18T12:55:01Z",
-    "shortDescription": "*GTD*Automat*Dynaudio*Radar*Keyless*Led*Bi-Xenon*Climatronik*FULL",
-    "categoryId": 29,
-    "categoryCode": "osobowe",
-    "categoryName": "Osobowe",
+    "sellerId": "108526",
+    "sellerName": "PHU DYREK",
+    "sellerWebsite": "https://autodyrek.otomoto.pl",
+    "createdAt": "2026-11-26T20:18:00Z",
+    "shortDescription": "Hiab Palfinger Fassi",
+    "categoryId": 87,
+    "categoryCode": "ciezarowe",
+    "categoryName": "Ciężarowe",
     "breadcrumbs": [
-      "Osobowe",
-      "Volkswagen",
-      "Golf"
+      "Ciężarowe",
+      "MAN",
+      "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 E-8 HIPRO * Energetyka * Sprowadzony *"
     ],
     "breadcrumbUrls": [
-      "https://www.otomoto.pl/osobowe",
-      "https://www.otomoto.pl/osobowe/volkswagen",
-      "https://www.otomoto.pl/osobowe/volkswagen/golf"
+      "https://www.otomoto.pl/ciezarowe",
+      "https://www.otomoto.pl/ciezarowe/man",
+      "https://www.otomoto.pl/ciezarowe/man/* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 E-8 HIPRO * Energetyka * Sprowadzony *"
     ],
-    "verifiedCar": false,
-    "priceEvaluation": "within_market",
+    "invoiceIssued": true,
     "promotionServices": [
-      "export_olx",
       "topads",
+      "export_olx",
       "bump_up"
     ],
+    "promoted": true,
+    "packages": [
+      "Ultra"
+    ],
+    "sellerUuid": "1056d894-c39e-4e41-840f-4501be264c13",
+    "mainFeatures": [
+      "2009",
+      "330000 km",
+      "Diesel"
+    ],
+    "attributes": {
+      "make": {
+        "value": "man",
+        "label": "MAN"
+      },
+      "fuel_type": {
+        "value": "diesel",
+        "label": "Diesel"
+      },
+      "mileage": {
+        "value": "330000",
+        "label": "330000 km"
+      },
+      "engine_power": {
+        "value": "440",
+        "label": "440 KM"
+      },
+      "model": {
+        "value": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 E-8 HIPRO * Energetyka * Sprowadzony *",
+        "label": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 E-8 HIPRO * Energetyka * Sprowadzony *"
+      },
+      "year": {
+        "value": "2009",
+        "label": "2009"
+      }
+    },
+    "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
+    "pageIndex": 1,
+    "scrapedAt": "2026-12-03T01:09:26Z",
+    "daysListed": 6,
+    "firstSeen": "2026-11-26T21:27:22Z",
+    "daysTracked": 6,
+    "previousPrice": 329000,
+    "priceChange": 0,
+    "priceChangePct": 0,
+    "firstSeenAt": "2026-12-03T00:20:19Z",
+    "daysToFirstList": 0
+  },
+  {
+    "id": "6149249985",
+    "url": "https://www.otomoto.pl/ciezarowe/oferta/man-kiper-bordmatic-man-tga-wywrotka-naped-6x4-ID6I9CPn.html",
+    "title": "MAN * Kiper Bordmatic * MAN TGA * Wywrotka * Napęd 6x4 *",
+    "priceAmount": 144000,
+    "priceCurrency": "PLN",
+    "priceIsGross": true,
+    "make": "MAN",
+    "makeSlug": "man",
+    "model": "* Kiper Bordmatic * MAN TGA * Wywrotka * Napęd 6x4 *",
+    "modelSlug": "* Kiper Bordmatic * MAN TGA * Wywrotka * Napęd 6x4 *",
+    "version": null,
+    "year": 2004,
+    "mileageKm": 650000,
+    "fuelType": "diesel",
+    "gearbox": null,
+    "engineCapacityCm3": null,
+    "enginePowerHp": 480,
+    "city": "Podegrodzie",
+    "region": "Małopolskie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/l9uzxl13u6c51-OTOMOTOPL/image;s=640x480",
+    "sellerType": "business",
+    "sellerId": "108526",
+    "sellerName": "PHU DYREK",
+    "sellerWebsite": "https://autodyrek.otomoto.pl",
+    "createdAt": "2026-11-26T19:51:57Z",
+    "shortDescription": "Kiper Wywrotka Meiller",
+    "categoryId": 89,
+    "categoryCode": "ciezarowe",
+    "categoryName": "Ciężarowe",
+    "breadcrumbs": [
+      "Ciężarowe",
+      "MAN",
+      "* Kiper Bordmatic * MAN TGA * Wywrotka * Napęd 6x4 *"
+    ],
+    "breadcrumbUrls": [
+      "https://www.otomoto.pl/ciezarowe",
+      "https://www.otomoto.pl/ciezarowe/man",
+      "https://www.otomoto.pl/ciezarowe/man/* Kiper Bordmatic * MAN TGA * Wywrotka * Napęd 6x4 *"
+    ],
+    "invoiceIssued": true,
+    "promotionServices": [
+      "topads",
+      "bump_up",
+      "export_olx"
+    ],
+    "promoted": true,
+    "packages": [
+      "Ultra"
+    ],
+    "sellerUuid": "1056d894-c39e-4e41-840f-4501be264c13",
+    "mainFeatures": [
+      "2004",
+      "650000 km",
+      "Diesel"
+    ],
+    "attributes": {
+      "make": {
+        "value": "man",
+        "label": "MAN"
+      },
+      "fuel_type": {
+        "value": "diesel",
+        "label": "Diesel"
+      },
+      "mileage": {
+        "value": "650000",
+        "label": "650000 km"
+      },
+      "engine_power": {
+        "value": "480",
+        "label": "480 KM"
+      },
+      "model": {
+        "value": "* Kiper Bordmatic * MAN TGA * Wywrotka * Napęd 6x4 *",
+        "label": "* Kiper Bordmatic * MAN TGA * Wywrotka * Napęd 6x4 *"
+      },
+      "year": {
+        "value": "2004",
+        "label": "2004"
+      }
+    },
+    "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
+    "pageIndex": 1,
+    "scrapedAt": "2026-12-03T01:09:26Z",
+    "daysListed": 6,
+    "firstSeen": "2026-11-26T20:01:44Z",
+    "daysTracked": 6,
+    "previousPrice": 144000,
+    "priceChange": 0,
+    "priceChangePct": 0,
+    "firstSeenAt": "2026-12-03T00:20:19Z",
+    "daysToFirstList": 0
+  },
+  {
+    "id": "6152061638",
+    "url": "https://www.otomoto.pl/ciezarowe/oferta/man-tgm-12-290-kontener-winda-18-europalet-510-tys-km-sypialka-euro-6-2018-rok-ID6IlqgC.html",
+    "title": "MAN TGM 12.290 / KONTENER / WINDA / 18 EUROPALET / 510 TYŚ KM / SYPIALKA / EURO 6 / 2018 ROK",
+    "priceAmount": 128000,
+    "priceCurrency": "PLN",
+    "priceIsGross": true,
+    "make": "MAN",
+    "makeSlug": "man",
+    "model": "TGM 12.290 / KONTENER / WINDA / 18 EUROPALET / 510 TYŚ KM / SYPIALKA / EURO 6 / 2018 ROK",
+    "modelSlug": "TGM 12.290 / KONTENER / WINDA / 18 EUROPALET / 510 TYŚ KM / SYPIALKA / EURO 6 / 2018 ROK",
+    "version": null,
+    "year": 2018,
+    "mileageKm": 510000,
+    "fuelType": "diesel",
+    "gearbox": null,
+    "engineCapacityCm3": 6871,
+    "enginePowerHp": 290,
+    "city": "Kielce",
+    "region": "Świętokrzyskie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/wabpiho9fm9t-OTOMOTOPL/image;s=640x480",
+    "sellerType": "business",
+    "sellerId": "15276210",
+    "sellerName": "D-BEST TRUCK",
+    "sellerWebsite": "https://d-best.otomoto.pl",
+    "createdAt": "2026-12-02T19:05:03Z",
+    "shortDescription": "Tgl / 19.5 Koła",
+    "categoryId": 147,
+    "categoryCode": "ciezarowe",
+    "categoryName": "Ciężarowe",
+    "breadcrumbs": [
+      "Ciężarowe",
+      "MAN",
+      "TGM 12.290 / KONTENER / WINDA / 18 EUROPALET / 510 TYŚ KM / SYPIALKA / EURO 6 / 2018 ROK"
+    ],
+    "breadcrumbUrls": [
+      "https://www.otomoto.pl/ciezarowe",
+      "https://www.otomoto.pl/ciezarowe/man",
+      "https://www.otomoto.pl/ciezarowe/man/TGM 12.290 / KONTENER / WINDA / 18 EUROPALET / 510 TYŚ KM / SYPIALKA / EURO 6 / 2018 ROK"
+    ],
+    "invoiceIssued": true,
+    "promotionServices": [
+      "topads",
+      "export_olx"
+    ],
+    "promoted": true,
     "packages": [
       "Ultra"
     ],
     "sellerServices": [
-      "financing",
-      "towing",
-      "home-delivery"
+      "financing"
     ],
-    "sellerUuid": "8fd18f9f-5251-489c-b64b-0ab45cce323a",
+    "sellerUuid": "ba5bbcbb-26fb-47d2-ba78-0e796c7bccc8",
     "mainFeatures": [
-      "2013",
-      "256865 km",
-      "1968 cm3",
+      "2018",
+      "510000 km",
+      "6871 cm3",
       "Diesel"
     ],
     "attributes": {
       "make": {
-        "value": "volkswagen",
-        "label": "Volkswagen"
+        "value": "man",
+        "label": "MAN"
       },
       "fuel_type": {
         "value": "diesel",
         "label": "Diesel"
       },
-      "gearbox": {
-        "value": "automatic",
-        "label": "Automatyczna"
-      },
-      "country_origin": {
-        "value": "d",
-        "label": "Niemcy"
-      },
       "mileage": {
-        "value": "256865",
-        "label": "256865 km"
+        "value": "510000",
+        "label": "510000 km"
       },
       "engine_capacity": {
-        "value": "1968",
-        "label": "1968 cm3"
+        "value": "6871",
+        "label": "6871 cm3"
       },
       "engine_power": {
-        "value": "184",
-        "label": "184 KM"
+        "value": "290",
+        "label": "290 KM"
       },
       "model": {
-        "value": "golf",
-        "label": "Golf"
-      },
-      "version": {
-        "value": "ver-gtd-2-0-tdi-scr-dsg",
-        "label": "GTD 2.0 TDI SCR DSG"
+        "value": "TGM 12.290 / KONTENER / WINDA / 18 EUROPALET / 510 TYŚ KM / SYPIALKA / EURO 6 / 2018 ROK",
+        "label": "TGM 12.290 / KONTENER / WINDA / 18 EUROPALET / 510 TYŚ KM / SYPIALKA / EURO 6 / 2018 ROK"
       },
       "year": {
-        "value": "2013",
-        "label": "2013"
+        "value": "2018",
+        "label": "2018"
       }
     },
-    "countryOrigin": "de",
-    "sourceUrl": "https://www.otomoto.pl/osobowe/volkswagen/golf?search%5Bfilter_float_price%3Ato%5D=40000&search%5Bfilter_enum_fuel_type%5D=diesel",
+    "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
     "pageIndex": 1,
-    "scrapedAt": "2026-12-01T20:47:32Z",
-    "daysListed": 13,
-    "firstSeen": "2026-11-18T18:41:16Z",
-    "daysTracked": 13,
-    "previousPrice": 39900,
+    "scrapedAt": "2026-12-03T01:09:26Z",
+    "daysListed": 0,
+    "firstSeen": "2026-12-03T00:20:19Z",
+    "daysTracked": 0,
+    "previousPrice": 128000,
     "priceChange": 0,
     "priceChangePct": 0,
-    "firstSeenAt": "2026-12-01T00:31:38Z",
+    "firstSeenAt": "2026-12-03T00:20:19Z",
     "daysToFirstList": 0
   }
 ]

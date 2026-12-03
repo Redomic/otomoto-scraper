@@ -62,6 +62,8 @@ Set `priceDroppedOnly` on a daily task and each run returns only cars that actua
 
 For a feed of newly listed cars, set `newWithinDays` to the number of days you care about, for example 7. The run keeps only cars our shared price history first saw in that window, so it works on your very first run instead of waiting for the Actor to build your own history. Every returned row's `firstSeen` falls inside the window, cars we have no first-sighting date for are left out, and the run status says how many cars were checked and dropped. Like price-drop alerts, it keeps turning results pages until it has `maxItems` cars inside the window rather than stopping at the first page that has none.
 
+To see only cars a seller recently bumped to the top of the search, set `bumpedWithinDays`. With `bumpedWithinDays: 7`, the run returns only listings whose `bumpedAt` is within the last 7 days; cars with no bump date are left out, and the run status reports how many cars were checked and dropped.
+
 Business buyers need to know whether they can reclaim VAT. When Otomoto shows the badge, a row carries `invoiceIssued: true` for a seller who issues a VAT invoice (faktura VAT) and `vatIncluded: true` for a price that already includes VAT. Here is a real BMW from a search run with both badges:
 
 ```json
@@ -346,14 +348,15 @@ Every row also carries `attributes`, the full dictionary of parameters Otomoto p
 }
 ```
 
-When you track competitors, it helps to know which of their cars pay for visibility. Search cards, offer pages and dealer ads carry `promotionServices`, the add-ons Otomoto publishes for the ad: `topads` buys top placement, `highlight`, `bump_up` and `ad_homepage` buy extra exposure, and `export_olx` also lists the car on OLX. A listing with no add-ons leaves the field out. Here is a real BMW search row:
+When you track competitors, it helps to know which of their cars pay for visibility. Search cards, offer pages and dealer ads carry `promotionServices`, the add-ons Otomoto publishes for the ad: `topads` buys top placement, `highlight`, `bump_up` and `ad_homepage` buy extra exposure, and `export_olx` also lists the car on OLX. `promoted` is true when the listing pays for any add-on or is a premium top ad, and `highlighted` is true when Otomoto's highlight add-on is present. A listing with no add-ons leaves these fields out. Here is a real BMW search row:
 
 ```json
 {
   "title": "BMW Seria 4 430i GPF xDrive M Sport",
   "priceAmount": 41400,
   "city": "Warszawa",
-  "promotionServices": ["topads", "export_olx"]
+  "promotionServices": ["topads", "export_olx"],
+  "promoted": true
 }
 ```
 
@@ -378,7 +381,8 @@ Otomoto also flags the ads it places at the top of a search. Where that flag is 
   "city": "Sobolew",
   "region": "Mazowieckie",
   "promotionServices": ["bump_up", "export_olx"],
-  "topAd": true
+  "topAd": true,
+  "promoted": true
 }
 ```
 
@@ -393,116 +397,101 @@ Real rows from a recent run: [`sample.json`](sample.json) · [`sample.csv`](samp
 
 ```json
 {
-  "id": "6151675450",
-  "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IjNNM.html",
-  "title": "BMW Seria 3 318d Advantage",
-  "priceAmount": 48900,
+  "id": "6151744015",
+  "url": "https://www.otomoto.pl/ciezarowe/oferta/man-tgs-18-360-hydrodrive-4x4-smieciarka-faun-ID6Ik5DF.html",
+  "title": "MAN TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
+  "priceAmount": 102582,
   "priceCurrency": "PLN",
-  "priceIsGross": true,
-  "make": "BMW",
-  "makeSlug": "bmw",
-  "model": "Seria 3",
-  "modelSlug": "seria-3",
-  "version": "318d Advantage",
-  "year": 2017,
-  "mileageKm": 149286,
+  "priceIsGross": false,
+  "make": "MAN",
+  "makeSlug": "man",
+  "model": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
+  "modelSlug": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
+  "version": null,
+  "year": 2011,
+  "mileageKm": 147613,
   "fuelType": "diesel",
-  "gearbox": "automatic",
-  "engineCapacityCm3": 1995,
-  "enginePowerHp": 150,
-  "city": "Warszawa",
-  "region": "Mazowieckie",
-  "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/25rtd01rykmp-OTOMOTOPL/image;s=640x480",
+  "gearbox": null,
+  "engineCapacityCm3": 10518,
+  "enginePowerHp": 360,
+  "city": "Mąkowarsko",
+  "region": "Kujawsko-pomorskie",
+  "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/2fykrlhq6vhb-OTOMOTOPL/image;s=640x480",
   "sellerType": "business",
-  "sellerId": "2528073",
-  "sellerName": "Autohero Center Warszawa Młociny",
-  "sellerWebsite": "https://Autohero.otomoto.pl",
-  "createdAt": "2026-11-13T13:47:20Z",
-  "shortDescription": "GT Automat Nawigacja Tempomat PDC",
-  "categoryId": 29,
-  "categoryCode": "osobowe",
-  "categoryName": "Osobowe",
+  "sellerId": "15311955",
+  "sellerName": "Gruchała",
+  "sellerWebsite": null,
+  "createdAt": "2026-11-17T21:15:22Z",
+  "shortDescription": "MAN TGS 18.360 / HYDRODRIVE 4x4 / Śmieciarka Faun Dwuosiowa",
+  "categoryId": 91,
+  "categoryCode": "ciezarowe",
+  "categoryName": "Ciężarowe",
   "breadcrumbs": [
-    "Osobowe",
-    "BMW",
-    "Seria 3"
+    "Ciężarowe",
+    "MAN",
+    "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN"
   ],
   "breadcrumbUrls": [
-    "https://www.otomoto.pl/osobowe",
-    "https://www.otomoto.pl/osobowe/bmw",
-    "https://www.otomoto.pl/osobowe/bmw/seria-3"
+    "https://www.otomoto.pl/ciezarowe",
+    "https://www.otomoto.pl/ciezarowe/man",
+    "https://www.otomoto.pl/ciezarowe/man/TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN"
   ],
-  "verifiedCar": false,
-  "priceEvaluation": "below_market",
+  "invoiceIssued": true,
+  "vatIncluded": true,
   "promotionServices": [
     "topads",
     "bump_up",
     "export_olx"
   ],
-  "packages": [
-    "Pro Plus"
-  ],
-  "sellerServices": [
-    "financing",
-    "insurance",
-    "home-delivery"
-  ],
-  "sellerUuid": "2eea5963-272e-4810-9f4a-88e2dab6ee4b",
+  "promoted": true,
+  "sellerUuid": "9882e81a-4620-434e-89e3-c90d9ade7d64",
   "mainFeatures": [
-    "2017",
-    "149286 km",
-    "1995 cm3",
+    "2011",
+    "147613 km",
+    "10518 cm3",
     "Diesel"
   ],
   "attributes": {
     "make": {
-      "value": "bmw",
-      "label": "BMW"
+      "value": "man",
+      "label": "MAN"
     },
     "fuel_type": {
       "value": "diesel",
       "label": "Diesel"
     },
-    "gearbox": {
-      "value": "automatic",
-      "label": "Automatyczna"
-    },
-    "country_origin": {
-      "value": "b",
-      "label": "Belgia"
-    },
     "mileage": {
-      "value": "149286",
-      "label": "149286 km"
+      "value": "147613",
+      "label": "147613 km"
     },
     "engine_capacity": {
-      "value": "1995",
-      "label": "1995 cm3"
+      "value": "10518",
+      "label": "10518 cm3"
     },
     "engine_power": {
-      "value": "150",
-      "label": "150 KM"
+      "value": "360",
+      "label": "360 KM"
     },
     "model": {
-      "value": "seria-3",
-      "label": "Seria 3"
-    },
-    "version": {
-      "value": "ver-318d-advantage",
-      "label": "318d Advantage"
+      "value": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
+      "label": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN"
     },
     "year": {
-      "value": "2017",
-      "label": "2017"
+      "value": "2011",
+      "label": "2011"
     }
   },
-  "countryOrigin": "be",
-  "sourceUrl": "https://www.otomoto.pl/osobowe/bmw/seria-3/warszawa",
+  "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
   "pageIndex": 1,
-  "scrapedAt": "2026-12-01T20:47:19Z",
-  "changeType": "none",
-  "firstSeen": "2026-12-01T20:47:19Z",
-  "daysTracked": 0
+  "scrapedAt": "2026-12-03T01:09:26Z",
+  "daysListed": 15,
+  "firstSeen": "2026-11-17T22:00:05Z",
+  "daysTracked": 15,
+  "previousPrice": 102582,
+  "priceChange": 0,
+  "priceChangePct": 0,
+  "firstSeenAt": "2026-12-03T00:20:19Z",
+  "daysToFirstList": 0
 }
 ```
 
