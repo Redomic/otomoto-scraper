@@ -1,426 +1,244 @@
 [
   {
-    "id": "6151744015",
-    "url": "https://www.otomoto.pl/ciezarowe/oferta/man-tgs-18-360-hydrodrive-4x4-smieciarka-faun-ID6Ik5DF.html",
-    "title": "MAN TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
-    "priceAmount": 102582,
+    "id": "6152021143",
+    "url": "https://www.otomoto.pl/ciezarowe/oferta/man-tgl-12-220-ID6IlfJt.html",
+    "title": "MAN TGL 12.220",
+    "priceAmount": 95325,
     "priceCurrency": "PLN",
     "priceIsGross": false,
     "make": "MAN",
     "makeSlug": "man",
-    "model": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
-    "modelSlug": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
+    "model": "TGL 12.220",
+    "modelSlug": "TGL 12.220",
     "version": null,
-    "year": 2011,
-    "mileageKm": 147613,
+    "year": 2017,
+    "mileageKm": 474488,
     "fuelType": "diesel",
     "gearbox": null,
-    "engineCapacityCm3": 10518,
-    "enginePowerHp": 360,
-    "city": "Mąkowarsko",
-    "region": "Kujawsko-pomorskie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/2fykrlhq6vhb-OTOMOTOPL/image;s=640x480",
+    "engineCapacityCm3": 4580,
+    "enginePowerHp": 220,
+    "city": "Kałuszyn",
+    "region": "Mazowieckie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/ds87vqgo541y1-OTOMOTOPL/image;s=640x480",
     "sellerType": "business",
-    "sellerId": "15311955",
-    "sellerName": "Gruchała",
-    "sellerWebsite": null,
-    "createdAt": "2026-11-17T21:15:22Z",
-    "shortDescription": "MAN TGS 18.360 / HYDRODRIVE 4x4 / Śmieciarka Faun Dwuosiowa",
-    "categoryId": 91,
-    "categoryCode": "ciezarowe",
-    "categoryName": "Ciężarowe",
-    "breadcrumbs": [
-      "Ciężarowe",
-      "MAN",
-      "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN"
-    ],
-    "breadcrumbUrls": [
-      "https://www.otomoto.pl/ciezarowe",
-      "https://www.otomoto.pl/ciezarowe/man",
-      "https://www.otomoto.pl/ciezarowe/man/TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN"
-    ],
-    "invoiceIssued": true,
-    "vatIncluded": true,
-    "promotionServices": [
-      "topads",
-      "bump_up",
-      "export_olx"
-    ],
-    "promoted": true,
-    "sellerUuid": "9882e81a-4620-434e-89e3-c90d9ade7d64",
-    "mainFeatures": [
-      "2011",
-      "147613 km",
-      "10518 cm3",
-      "Diesel"
-    ],
-    "attributes": {
-      "make": {
-        "value": "man",
-        "label": "MAN"
-      },
-      "fuel_type": {
-        "value": "diesel",
-        "label": "Diesel"
-      },
-      "mileage": {
-        "value": "147613",
-        "label": "147613 km"
-      },
-      "engine_capacity": {
-        "value": "10518",
-        "label": "10518 cm3"
-      },
-      "engine_power": {
-        "value": "360",
-        "label": "360 KM"
-      },
-      "model": {
-        "value": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
-        "label": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN"
-      },
-      "year": {
-        "value": "2011",
-        "label": "2011"
-      }
-    },
-    "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
-    "pageIndex": 1,
-    "scrapedAt": "2026-12-03T01:09:26Z",
-    "daysListed": 15,
-    "firstSeen": "2026-11-17T22:00:05Z",
-    "daysTracked": 15,
-    "previousPrice": 102582,
-    "priceChange": 0,
-    "priceChangePct": 0,
-    "firstSeenAt": "2026-12-03T00:20:19Z",
-    "daysToFirstList": 0
-  },
-  {
-    "id": "6151895193",
-    "url": "https://www.otomoto.pl/ciezarowe/oferta/man-man-41-440-tgs-6x6-hds-kran-hiab-322-ep-5-hipro-energetyka-sprowadzony-ID6IkIY1.html",
-    "title": "MAN * MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 EP-5 HIPRO * Energetyka * Sprowadzony *",
-    "priceAmount": 417000,
-    "priceCurrency": "PLN",
-    "priceIsGross": true,
-    "make": "MAN",
-    "makeSlug": "man",
-    "model": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 EP-5 HIPRO * Energetyka * Sprowadzony *",
-    "modelSlug": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 EP-5 HIPRO * Energetyka * Sprowadzony *",
-    "version": null,
-    "year": 2012,
-    "mileageKm": 325000,
-    "fuelType": "diesel",
-    "gearbox": null,
-    "engineCapacityCm3": null,
-    "enginePowerHp": 440,
-    "city": "Podegrodzie",
-    "region": "Małopolskie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/km26wf7tvxoh1-OTOMOTOPL/image;s=640x480",
-    "sellerType": "business",
-    "sellerId": "108526",
-    "sellerName": "PHU DYREK",
-    "sellerWebsite": "https://autodyrek.otomoto.pl",
-    "createdAt": "2026-11-26T20:31:47Z",
-    "shortDescription": "Hiab Palfinger Fassi",
-    "categoryId": 87,
-    "categoryCode": "ciezarowe",
-    "categoryName": "Ciężarowe",
-    "breadcrumbs": [
-      "Ciężarowe",
-      "MAN",
-      "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 EP-5 HIPRO * Energetyka * Sprowadzony *"
-    ],
-    "breadcrumbUrls": [
-      "https://www.otomoto.pl/ciezarowe",
-      "https://www.otomoto.pl/ciezarowe/man",
-      "https://www.otomoto.pl/ciezarowe/man/* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 EP-5 HIPRO * Energetyka * Sprowadzony *"
-    ],
-    "invoiceIssued": true,
-    "promotionServices": [
-      "topads",
-      "export_olx",
-      "bump_up"
-    ],
-    "promoted": true,
-    "packages": [
-      "Ultra"
-    ],
-    "sellerUuid": "1056d894-c39e-4e41-840f-4501be264c13",
-    "mainFeatures": [
-      "2012",
-      "325000 km",
-      "Diesel"
-    ],
-    "attributes": {
-      "make": {
-        "value": "man",
-        "label": "MAN"
-      },
-      "fuel_type": {
-        "value": "diesel",
-        "label": "Diesel"
-      },
-      "mileage": {
-        "value": "325000",
-        "label": "325000 km"
-      },
-      "engine_power": {
-        "value": "440",
-        "label": "440 KM"
-      },
-      "model": {
-        "value": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 EP-5 HIPRO * Energetyka * Sprowadzony *",
-        "label": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 EP-5 HIPRO * Energetyka * Sprowadzony *"
-      },
-      "year": {
-        "value": "2012",
-        "label": "2012"
-      }
-    },
-    "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
-    "pageIndex": 1,
-    "scrapedAt": "2026-12-03T01:09:26Z",
-    "daysListed": 6,
-    "firstSeen": "2026-11-26T21:27:22Z",
-    "daysTracked": 6,
-    "previousPrice": 417000,
-    "priceChange": 0,
-    "priceChangePct": 0,
-    "firstSeenAt": "2026-12-03T00:20:19Z",
-    "daysToFirstList": 0
-  },
-  {
-    "id": "6151894567",
-    "url": "https://www.otomoto.pl/ciezarowe/oferta/man-man-41-440-tgs-6x6-hds-kran-hiab-322-e-8-hipro-energetyka-sprowadzony-ID6IkINW.html",
-    "title": "MAN * MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 E-8 HIPRO * Energetyka * Sprowadzony *",
-    "priceAmount": 329000,
-    "priceCurrency": "PLN",
-    "priceIsGross": true,
-    "make": "MAN",
-    "makeSlug": "man",
-    "model": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 E-8 HIPRO * Energetyka * Sprowadzony *",
-    "modelSlug": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 E-8 HIPRO * Energetyka * Sprowadzony *",
-    "version": null,
-    "year": 2009,
-    "mileageKm": 330000,
-    "fuelType": "diesel",
-    "gearbox": null,
-    "engineCapacityCm3": null,
-    "enginePowerHp": 440,
-    "city": "Podegrodzie",
-    "region": "Małopolskie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/w5nurrjpvex1-OTOMOTOPL/image;s=640x480",
-    "sellerType": "business",
-    "sellerId": "108526",
-    "sellerName": "PHU DYREK",
-    "sellerWebsite": "https://autodyrek.otomoto.pl",
-    "createdAt": "2026-11-26T20:18:00Z",
-    "shortDescription": "Hiab Palfinger Fassi",
-    "categoryId": 87,
-    "categoryCode": "ciezarowe",
-    "categoryName": "Ciężarowe",
-    "breadcrumbs": [
-      "Ciężarowe",
-      "MAN",
-      "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 E-8 HIPRO * Energetyka * Sprowadzony *"
-    ],
-    "breadcrumbUrls": [
-      "https://www.otomoto.pl/ciezarowe",
-      "https://www.otomoto.pl/ciezarowe/man",
-      "https://www.otomoto.pl/ciezarowe/man/* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 E-8 HIPRO * Energetyka * Sprowadzony *"
-    ],
-    "invoiceIssued": true,
-    "promotionServices": [
-      "topads",
-      "export_olx",
-      "bump_up"
-    ],
-    "promoted": true,
-    "packages": [
-      "Ultra"
-    ],
-    "sellerUuid": "1056d894-c39e-4e41-840f-4501be264c13",
-    "mainFeatures": [
-      "2009",
-      "330000 km",
-      "Diesel"
-    ],
-    "attributes": {
-      "make": {
-        "value": "man",
-        "label": "MAN"
-      },
-      "fuel_type": {
-        "value": "diesel",
-        "label": "Diesel"
-      },
-      "mileage": {
-        "value": "330000",
-        "label": "330000 km"
-      },
-      "engine_power": {
-        "value": "440",
-        "label": "440 KM"
-      },
-      "model": {
-        "value": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 E-8 HIPRO * Energetyka * Sprowadzony *",
-        "label": "* MAN 41.440 TGS * 6x6 * HDS Kran Hiab 322 E-8 HIPRO * Energetyka * Sprowadzony *"
-      },
-      "year": {
-        "value": "2009",
-        "label": "2009"
-      }
-    },
-    "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
-    "pageIndex": 1,
-    "scrapedAt": "2026-12-03T01:09:26Z",
-    "daysListed": 6,
-    "firstSeen": "2026-11-26T21:27:22Z",
-    "daysTracked": 6,
-    "previousPrice": 329000,
-    "priceChange": 0,
-    "priceChangePct": 0,
-    "firstSeenAt": "2026-12-03T00:20:19Z",
-    "daysToFirstList": 0
-  },
-  {
-    "id": "6149249985",
-    "url": "https://www.otomoto.pl/ciezarowe/oferta/man-kiper-bordmatic-man-tga-wywrotka-naped-6x4-ID6I9CPn.html",
-    "title": "MAN * Kiper Bordmatic * MAN TGA * Wywrotka * Napęd 6x4 *",
-    "priceAmount": 144000,
-    "priceCurrency": "PLN",
-    "priceIsGross": true,
-    "make": "MAN",
-    "makeSlug": "man",
-    "model": "* Kiper Bordmatic * MAN TGA * Wywrotka * Napęd 6x4 *",
-    "modelSlug": "* Kiper Bordmatic * MAN TGA * Wywrotka * Napęd 6x4 *",
-    "version": null,
-    "year": 2004,
-    "mileageKm": 650000,
-    "fuelType": "diesel",
-    "gearbox": null,
-    "engineCapacityCm3": null,
-    "enginePowerHp": 480,
-    "city": "Podegrodzie",
-    "region": "Małopolskie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/l9uzxl13u6c51-OTOMOTOPL/image;s=640x480",
-    "sellerType": "business",
-    "sellerId": "108526",
-    "sellerName": "PHU DYREK",
-    "sellerWebsite": "https://autodyrek.otomoto.pl",
-    "createdAt": "2026-11-26T19:51:57Z",
-    "shortDescription": "Kiper Wywrotka Meiller",
-    "categoryId": 89,
-    "categoryCode": "ciezarowe",
-    "categoryName": "Ciężarowe",
-    "breadcrumbs": [
-      "Ciężarowe",
-      "MAN",
-      "* Kiper Bordmatic * MAN TGA * Wywrotka * Napęd 6x4 *"
-    ],
-    "breadcrumbUrls": [
-      "https://www.otomoto.pl/ciezarowe",
-      "https://www.otomoto.pl/ciezarowe/man",
-      "https://www.otomoto.pl/ciezarowe/man/* Kiper Bordmatic * MAN TGA * Wywrotka * Napęd 6x4 *"
-    ],
-    "invoiceIssued": true,
-    "promotionServices": [
-      "topads",
-      "bump_up",
-      "export_olx"
-    ],
-    "promoted": true,
-    "packages": [
-      "Ultra"
-    ],
-    "sellerUuid": "1056d894-c39e-4e41-840f-4501be264c13",
-    "mainFeatures": [
-      "2004",
-      "650000 km",
-      "Diesel"
-    ],
-    "attributes": {
-      "make": {
-        "value": "man",
-        "label": "MAN"
-      },
-      "fuel_type": {
-        "value": "diesel",
-        "label": "Diesel"
-      },
-      "mileage": {
-        "value": "650000",
-        "label": "650000 km"
-      },
-      "engine_power": {
-        "value": "480",
-        "label": "480 KM"
-      },
-      "model": {
-        "value": "* Kiper Bordmatic * MAN TGA * Wywrotka * Napęd 6x4 *",
-        "label": "* Kiper Bordmatic * MAN TGA * Wywrotka * Napęd 6x4 *"
-      },
-      "year": {
-        "value": "2004",
-        "label": "2004"
-      }
-    },
-    "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
-    "pageIndex": 1,
-    "scrapedAt": "2026-12-03T01:09:26Z",
-    "daysListed": 6,
-    "firstSeen": "2026-11-26T20:01:44Z",
-    "daysTracked": 6,
-    "previousPrice": 144000,
-    "priceChange": 0,
-    "priceChangePct": 0,
-    "firstSeenAt": "2026-12-03T00:20:19Z",
-    "daysToFirstList": 0
-  },
-  {
-    "id": "6152061638",
-    "url": "https://www.otomoto.pl/ciezarowe/oferta/man-tgm-12-290-kontener-winda-18-europalet-510-tys-km-sypialka-euro-6-2018-rok-ID6IlqgC.html",
-    "title": "MAN TGM 12.290 / KONTENER / WINDA / 18 EUROPALET / 510 TYŚ KM / SYPIALKA / EURO 6 / 2018 ROK",
-    "priceAmount": 128000,
-    "priceCurrency": "PLN",
-    "priceIsGross": true,
-    "make": "MAN",
-    "makeSlug": "man",
-    "model": "TGM 12.290 / KONTENER / WINDA / 18 EUROPALET / 510 TYŚ KM / SYPIALKA / EURO 6 / 2018 ROK",
-    "modelSlug": "TGM 12.290 / KONTENER / WINDA / 18 EUROPALET / 510 TYŚ KM / SYPIALKA / EURO 6 / 2018 ROK",
-    "version": null,
-    "year": 2018,
-    "mileageKm": 510000,
-    "fuelType": "diesel",
-    "gearbox": null,
-    "engineCapacityCm3": 6871,
-    "enginePowerHp": 290,
-    "city": "Kielce",
-    "region": "Świętokrzyskie",
-    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/wabpiho9fm9t-OTOMOTOPL/image;s=640x480",
-    "sellerType": "business",
-    "sellerId": "15276210",
-    "sellerName": "D-BEST TRUCK",
-    "sellerWebsite": "https://d-best.otomoto.pl",
-    "createdAt": "2026-12-02T19:05:03Z",
-    "shortDescription": "Tgl / 19.5 Koła",
+    "sellerId": "14943165",
+    "sellerName": "MZ-AUTO",
+    "sellerWebsite": "https://MZ-AUTO.otomoto.pl",
+    "createdAt": "2026-12-01T18:54:29Z",
+    "shortDescription": "Klimatyzacja",
     "categoryId": 147,
     "categoryCode": "ciezarowe",
     "categoryName": "Ciężarowe",
     "breadcrumbs": [
       "Ciężarowe",
       "MAN",
-      "TGM 12.290 / KONTENER / WINDA / 18 EUROPALET / 510 TYŚ KM / SYPIALKA / EURO 6 / 2018 ROK"
+      "TGL 12.220"
     ],
     "breadcrumbUrls": [
       "https://www.otomoto.pl/ciezarowe",
       "https://www.otomoto.pl/ciezarowe/man",
-      "https://www.otomoto.pl/ciezarowe/man/TGM 12.290 / KONTENER / WINDA / 18 EUROPALET / 510 TYŚ KM / SYPIALKA / EURO 6 / 2018 ROK"
+      "https://www.otomoto.pl/ciezarowe/man/TGL 12.220"
+    ],
+    "invoiceIssued": true,
+    "vatIncluded": true,
+    "promotionServices": [
+      "topads",
+      "ad_homepage",
+      "export_olx",
+      "bump_up"
+    ],
+    "promoted": true,
+    "packages": [
+      "Pro Plus"
+    ],
+    "sellerUuid": "505a76a9-24c8-4a8e-a9b8-a03e3e981134",
+    "mainFeatures": [
+      "2017",
+      "474488 km",
+      "4580 cm3",
+      "Diesel"
+    ],
+    "attributes": {
+      "make": {
+        "value": "man",
+        "label": "MAN"
+      },
+      "fuel_type": {
+        "value": "diesel",
+        "label": "Diesel"
+      },
+      "mileage": {
+        "value": "474488",
+        "label": "474488 km"
+      },
+      "engine_capacity": {
+        "value": "4580",
+        "label": "4580 cm3"
+      },
+      "engine_power": {
+        "value": "220",
+        "label": "220 KM"
+      },
+      "model": {
+        "value": "TGL 12.220",
+        "label": "TGL 12.220"
+      },
+      "year": {
+        "value": "2017",
+        "label": "2017"
+      }
+    },
+    "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
+    "pageIndex": 1,
+    "scrapedAt": "2026-12-03T19:06:39Z",
+    "daysListed": 2,
+    "firstSeen": "2026-12-03T00:20:19Z",
+    "daysTracked": 0,
+    "previousPrice": 95325,
+    "priceChange": 0,
+    "priceChangePct": 0,
+    "firstSeenAt": "2026-12-03T00:20:19Z",
+    "daysToFirstList": 0
+  },
+  {
+    "id": "6151924729",
+    "url": "https://www.otomoto.pl/ciezarowe/oferta/man-tgx-ID6IkQEp.html",
+    "title": "MAN TGX",
+    "priceAmount": 17300,
+    "priceCurrency": "EUR",
+    "priceIsGross": true,
+    "make": "MAN",
+    "makeSlug": "man",
+    "model": "TGX",
+    "modelSlug": "TGX",
+    "version": null,
+    "year": 2018,
+    "mileageKm": 603000,
+    "fuelType": "diesel",
+    "gearbox": null,
+    "engineCapacityCm3": 12419,
+    "enginePowerHp": 500,
+    "city": "Żary",
+    "region": "Lubuskie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/x55gjt1merwq1-OTOMOTOPL/image;s=640x480",
+    "sellerType": "business",
+    "sellerId": "133098",
+    "sellerName": "ZIEMIA KROLEWSKA",
+    "sellerWebsite": "https://carsimport.otomoto.pl",
+    "createdAt": "2026-11-27T17:18:02Z",
+    "shortDescription": "18500 XLX,Retader",
+    "categoryId": 81,
+    "categoryCode": "ciezarowe",
+    "categoryName": "Ciężarowe",
+    "breadcrumbs": [
+      "Ciężarowe",
+      "MAN",
+      "TGX"
+    ],
+    "breadcrumbUrls": [
+      "https://www.otomoto.pl/ciezarowe",
+      "https://www.otomoto.pl/ciezarowe/man",
+      "https://www.otomoto.pl/ciezarowe/man/TGX"
+    ],
+    "promotionServices": [
+      "topads",
+      "bump_up",
+      "export_olx"
+    ],
+    "promoted": true,
+    "packages": [
+      "Ultra"
+    ],
+    "sellerUuid": "1972f9a8-9fea-4fb5-a1be-7da2cb8f3eb3",
+    "mainFeatures": [
+      "2018",
+      "603000 km",
+      "12419 cm3",
+      "Diesel"
+    ],
+    "attributes": {
+      "make": {
+        "value": "man",
+        "label": "MAN"
+      },
+      "fuel_type": {
+        "value": "diesel",
+        "label": "Diesel"
+      },
+      "mileage": {
+        "value": "603000",
+        "label": "603000 km"
+      },
+      "engine_capacity": {
+        "value": "12419",
+        "label": "12419 cm3"
+      },
+      "engine_power": {
+        "value": "500",
+        "label": "500 KM"
+      },
+      "model": {
+        "value": "TGX",
+        "label": "TGX"
+      },
+      "year": {
+        "value": "2018",
+        "label": "2018"
+      }
+    },
+    "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
+    "pageIndex": 1,
+    "scrapedAt": "2026-12-03T19:06:39Z",
+    "daysListed": 6,
+    "firstSeen": "2026-12-03T19:06:39Z",
+    "daysTracked": 0,
+    "firstSeenAt": "2026-12-03T19:06:39Z",
+    "daysToFirstList": 0
+  },
+  {
+    "id": "6151865767",
+    "url": "https://www.otomoto.pl/ciezarowe/oferta/man-tgl-8-180-ruthmann-tu285-wysokosc-28-5m-bok-20-5m-kosz-320kg-ID6IkBjp.html",
+    "title": "MAN TGL 8.180 Ruthmann TU285 (wysokość 28,5m bok 20,5m kosz-320kg)",
+    "priceAmount": 379000,
+    "priceCurrency": "PLN",
+    "priceIsGross": true,
+    "make": "MAN",
+    "makeSlug": "man",
+    "model": "TGL 8.180 Ruthmann TU285 (wysokość 28,5m bok 20,5m kosz-320kg)",
+    "modelSlug": "TGL 8.180 Ruthmann TU285 (wysokość 28,5m bok 20,5m kosz-320kg)",
+    "version": null,
+    "year": 2015,
+    "mileageKm": 65000,
+    "fuelType": "diesel",
+    "gearbox": null,
+    "engineCapacityCm3": 4580,
+    "enginePowerHp": 180,
+    "city": "Nowa Huta",
+    "region": "Świętokrzyskie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/6gqvgcbmgrem1-OTOMOTOPL/image;s=640x480",
+    "sellerType": "business",
+    "sellerId": "80000",
+    "sellerName": "DUET DUDA | Sprzedaż Pojazdów | Maszyn | Podnośników Koszowych | Wynajem | Skup | Zamiana",
+    "sellerWebsite": "https://duet-duda.otomoto.pl",
+    "createdAt": "2026-11-27T17:12:29Z",
+    "shortDescription": "Zwyżka Zadbany Super Stan nie GSR Palfinger Bison T 300 T 330 Wumag P7",
+    "categoryId": 87,
+    "categoryCode": "ciezarowe",
+    "categoryName": "Ciężarowe",
+    "breadcrumbs": [
+      "Ciężarowe",
+      "MAN",
+      "TGL 8.180 Ruthmann TU285 (wysokość 28,5m bok 20,5m kosz-320kg)"
+    ],
+    "breadcrumbUrls": [
+      "https://www.otomoto.pl/ciezarowe",
+      "https://www.otomoto.pl/ciezarowe/man",
+      "https://www.otomoto.pl/ciezarowe/man/TGL 8.180 Ruthmann TU285 (wysokość 28,5m bok 20,5m kosz-320kg)"
     ],
     "invoiceIssued": true,
     "promotionServices": [
       "topads",
+      "bump_up",
       "export_olx"
     ],
     "promoted": true,
@@ -428,12 +246,111 @@
       "Ultra"
     ],
     "sellerServices": [
-      "financing"
+      "financing",
+      "rent",
+      "insurance",
+      "home-delivery"
     ],
-    "sellerUuid": "ba5bbcbb-26fb-47d2-ba78-0e796c7bccc8",
+    "sellerUuid": "1f523c00-e242-409f-93a8-01f436f873db",
     "mainFeatures": [
-      "2018",
-      "510000 km",
+      "2015",
+      "65000 km",
+      "4580 cm3",
+      "Diesel"
+    ],
+    "attributes": {
+      "make": {
+        "value": "man",
+        "label": "MAN"
+      },
+      "fuel_type": {
+        "value": "diesel",
+        "label": "Diesel"
+      },
+      "mileage": {
+        "value": "65000",
+        "label": "65000 km"
+      },
+      "engine_capacity": {
+        "value": "4580",
+        "label": "4580 cm3"
+      },
+      "engine_power": {
+        "value": "180",
+        "label": "180 KM"
+      },
+      "model": {
+        "value": "TGL 8.180 Ruthmann TU285 (wysokość 28,5m bok 20,5m kosz-320kg)",
+        "label": "TGL 8.180 Ruthmann TU285 (wysokość 28,5m bok 20,5m kosz-320kg)"
+      },
+      "year": {
+        "value": "2015",
+        "label": "2015"
+      }
+    },
+    "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
+    "pageIndex": 1,
+    "scrapedAt": "2026-12-03T19:06:39Z",
+    "daysListed": 6,
+    "firstSeen": "2026-12-03T19:06:39Z",
+    "daysTracked": 0,
+    "firstSeenAt": "2026-12-03T19:06:39Z",
+    "daysToFirstList": 0
+  },
+  {
+    "id": "6151048951",
+    "url": "https://www.otomoto.pl/ciezarowe/oferta/man-tgm-15-250-chlodnia-multi-temperatura-z-de-15500-kg-dmc-super-stan-ID6IhaOX.html",
+    "title": "MAN TGM 15.250 CHŁODNIA MULTI TEMPERATURA Z DE 15500 KG DMC SUPER STAN !!!",
+    "priceAmount": 119000,
+    "priceCurrency": "PLN",
+    "priceIsGross": true,
+    "make": "MAN",
+    "makeSlug": "man",
+    "model": "TGM 15.250 CHŁODNIA MULTI TEMPERATURA Z DE 15500 KG DMC SUPER STAN !!!",
+    "modelSlug": "TGM 15.250 CHŁODNIA MULTI TEMPERATURA Z DE 15500 KG DMC SUPER STAN !!!",
+    "version": null,
+    "year": 2016,
+    "mileageKm": 530000,
+    "fuelType": "diesel",
+    "gearbox": null,
+    "engineCapacityCm3": 6871,
+    "enginePowerHp": 250,
+    "city": "Ozorków",
+    "region": "Łódzkie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/kszco7w9lp7u3-OTOMOTOPL/image;s=640x480",
+    "sellerType": "business",
+    "sellerId": "127826",
+    "sellerName": "PPHU KRYSPOL",
+    "sellerWebsite": "https://mkryspol.otomoto.pl",
+    "createdAt": "2026-11-11T11:25:48Z",
+    "shortDescription": null,
+    "categoryId": 85,
+    "categoryCode": "ciezarowe",
+    "categoryName": "Ciężarowe",
+    "breadcrumbs": [
+      "Ciężarowe",
+      "MAN",
+      "TGM 15.250 CHŁODNIA MULTI TEMPERATURA Z DE 15500 KG DMC SUPER STAN !!!"
+    ],
+    "breadcrumbUrls": [
+      "https://www.otomoto.pl/ciezarowe",
+      "https://www.otomoto.pl/ciezarowe/man",
+      "https://www.otomoto.pl/ciezarowe/man/TGM 15.250 CHŁODNIA MULTI TEMPERATURA Z DE 15500 KG DMC SUPER STAN !!!"
+    ],
+    "invoiceIssued": true,
+    "promotionServices": [
+      "topads",
+      "bump_up",
+      "export_olx"
+    ],
+    "promoted": true,
+    "packages": [
+      "Pro Plus"
+    ],
+    "sellerUuid": "279d8074-b78c-4f5f-afa0-063d4c841ea3",
+    "mainFeatures": [
+      "2016",
+      "530000 km",
       "6871 cm3",
       "Diesel"
     ],
@@ -447,36 +364,158 @@
         "label": "Diesel"
       },
       "mileage": {
-        "value": "510000",
-        "label": "510000 km"
+        "value": "530000",
+        "label": "530000 km"
       },
       "engine_capacity": {
         "value": "6871",
         "label": "6871 cm3"
       },
       "engine_power": {
-        "value": "290",
-        "label": "290 KM"
+        "value": "250",
+        "label": "250 KM"
       },
       "model": {
-        "value": "TGM 12.290 / KONTENER / WINDA / 18 EUROPALET / 510 TYŚ KM / SYPIALKA / EURO 6 / 2018 ROK",
-        "label": "TGM 12.290 / KONTENER / WINDA / 18 EUROPALET / 510 TYŚ KM / SYPIALKA / EURO 6 / 2018 ROK"
+        "value": "TGM 15.250 CHŁODNIA MULTI TEMPERATURA Z DE 15500 KG DMC SUPER STAN !!!",
+        "label": "TGM 15.250 CHŁODNIA MULTI TEMPERATURA Z DE 15500 KG DMC SUPER STAN !!!"
       },
       "year": {
-        "value": "2018",
-        "label": "2018"
+        "value": "2016",
+        "label": "2016"
       }
     },
     "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
     "pageIndex": 1,
-    "scrapedAt": "2026-12-03T01:09:26Z",
-    "daysListed": 0,
-    "firstSeen": "2026-12-03T00:20:19Z",
-    "daysTracked": 0,
-    "previousPrice": 128000,
+    "scrapedAt": "2026-12-03T19:06:39Z",
+    "daysListed": 22,
+    "firstSeen": "2026-11-29T21:42:25Z",
+    "daysTracked": 3,
+    "previousPrice": 119000,
     "priceChange": 0,
     "priceChangePct": 0,
-    "firstSeenAt": "2026-12-03T00:20:19Z",
+    "priceHistory7d": {
+      "asOf": "2026-12-03T19:06:39Z",
+      "points": [
+        {
+          "date": "2026-11-29",
+          "price": 119000
+        },
+        {
+          "date": "2026-12-03",
+          "price": 119000
+        }
+      ]
+    },
+    "observedPriceHistory": [
+      {
+        "date": "2026-11-29",
+        "price": 119000,
+        "observedAt": "2026-11-29T21:42:25Z"
+      },
+      {
+        "date": "2026-12-03",
+        "price": 119000,
+        "observedAt": "2026-12-03T19:06:39Z"
+      }
+    ],
+    "priceObservationsCount": 2,
+    "firstSeenAt": "2026-11-29T21:42:25Z",
+    "daysToFirstList": 4
+  },
+  {
+    "id": "6151922784",
+    "url": "https://www.otomoto.pl/ciezarowe/oferta/man-15-280-ID6IkQ92.html",
+    "title": "MAN 15.280",
+    "priceAmount": 11500,
+    "priceCurrency": "EUR",
+    "priceIsGross": true,
+    "make": "MAN",
+    "makeSlug": "man",
+    "model": "15.280",
+    "modelSlug": "15.280",
+    "version": null,
+    "year": 2009,
+    "mileageKm": 558000,
+    "fuelType": "diesel",
+    "gearbox": null,
+    "engineCapacityCm3": 6871,
+    "enginePowerHp": 280,
+    "city": "Warszawa",
+    "region": "Mazowieckie",
+    "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/q93kicrt5ntb1-OTOMOTOPL/image;s=640x480",
+    "sellerType": "business",
+    "sellerId": "77124",
+    "sellerName": "KORTRAK 1 s.c. JAN LISIECKI, MARIANNA",
+    "sellerWebsite": "https://kortrak1.otomoto.pl",
+    "createdAt": "2026-11-27T15:11:48Z",
+    "shortDescription": "Import. Napojówka. Winda",
+    "categoryId": 147,
+    "categoryCode": "ciezarowe",
+    "categoryName": "Ciężarowe",
+    "breadcrumbs": [
+      "Ciężarowe",
+      "MAN",
+      "15.280"
+    ],
+    "breadcrumbUrls": [
+      "https://www.otomoto.pl/ciezarowe",
+      "https://www.otomoto.pl/ciezarowe/man",
+      "https://www.otomoto.pl/ciezarowe/man/15.280"
+    ],
+    "invoiceIssued": true,
+    "promotionServices": [
+      "topads",
+      "bump_up",
+      "export_olx"
+    ],
+    "promoted": true,
+    "packages": [
+      "Pro Plus"
+    ],
+    "sellerUuid": "4464fc8a-3bf3-4f7d-82b1-a646e498217b",
+    "mainFeatures": [
+      "2009",
+      "558000 km",
+      "6871 cm3",
+      "Diesel"
+    ],
+    "attributes": {
+      "make": {
+        "value": "man",
+        "label": "MAN"
+      },
+      "fuel_type": {
+        "value": "diesel",
+        "label": "Diesel"
+      },
+      "mileage": {
+        "value": "558000",
+        "label": "558000 km"
+      },
+      "engine_capacity": {
+        "value": "6871",
+        "label": "6871 cm3"
+      },
+      "engine_power": {
+        "value": "280",
+        "label": "280 KM"
+      },
+      "model": {
+        "value": "15.280",
+        "label": "15.280"
+      },
+      "year": {
+        "value": "2009",
+        "label": "2009"
+      }
+    },
+    "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
+    "pageIndex": 1,
+    "scrapedAt": "2026-12-03T19:06:39Z",
+    "daysListed": 6,
+    "firstSeen": "2026-12-03T19:06:39Z",
+    "daysTracked": 0,
+    "firstSeenAt": "2026-12-03T19:06:39Z",
     "daysToFirstList": 0
   }
 ]

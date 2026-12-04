@@ -90,6 +90,18 @@ Detail mode also returns `netPrice`, the VAT-exclusive figure Otomoto prints bes
 
 The field is left off where Otomoto publishes no net price, so a search card or an offer page without the figure does not gain an empty column.
 
+Detail mode also returns the car's CO2 emissions and fuel consumption where Otomoto publishes them: `co2Emissions` in g/km, `urbanConsumption` and `extraUrbanConsumption` in litres per 100 km. They come from the same offer page already fetched. Here is a real BMW X5 offer:
+
+```json
+{
+  "title": "BMW X5 xDrive50i Sport-Aut",
+  "co2Emissions": 224,
+  "urbanConsumption": 12.9,
+  "extraUrbanConsumption": 7.7
+}
+```
+
+All three are left off where Otomoto publishes no value, so a car without them gains no empty column.
 Detail mode also tells you who is selling. Each row carries the seller's public Otomoto badges, the year they joined the site and how many cars they currently have listed, so you can tell an established dealer from a one-off seller. A dealer's row also includes `sellerAddress`, the public street address on their Otomoto profile, so you can see where a rival's stock actually sits. It also carries `sellerPostalCode`, the postcode Otomoto publishes on the same dealer profile, so you can group a rival's listings by area or match them to your own catchment. Here is a dealer from a real run:
 
 ```json
@@ -397,58 +409,62 @@ Real rows from a recent run: [`sample.json`](sample.json) · [`sample.csv`](samp
 
 ```json
 {
-  "id": "6151744015",
-  "url": "https://www.otomoto.pl/ciezarowe/oferta/man-tgs-18-360-hydrodrive-4x4-smieciarka-faun-ID6Ik5DF.html",
-  "title": "MAN TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
-  "priceAmount": 102582,
+  "id": "6152021143",
+  "url": "https://www.otomoto.pl/ciezarowe/oferta/man-tgl-12-220-ID6IlfJt.html",
+  "title": "MAN TGL 12.220",
+  "priceAmount": 95325,
   "priceCurrency": "PLN",
   "priceIsGross": false,
   "make": "MAN",
   "makeSlug": "man",
-  "model": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
-  "modelSlug": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
+  "model": "TGL 12.220",
+  "modelSlug": "TGL 12.220",
   "version": null,
-  "year": 2011,
-  "mileageKm": 147613,
+  "year": 2017,
+  "mileageKm": 474488,
   "fuelType": "diesel",
   "gearbox": null,
-  "engineCapacityCm3": 10518,
-  "enginePowerHp": 360,
-  "city": "Mąkowarsko",
-  "region": "Kujawsko-pomorskie",
-  "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/2fykrlhq6vhb-OTOMOTOPL/image;s=640x480",
+  "engineCapacityCm3": 4580,
+  "enginePowerHp": 220,
+  "city": "Kałuszyn",
+  "region": "Mazowieckie",
+  "thumbnailUrl": "https://ireland.apollo.olxcdn.com/v1/files/ds87vqgo541y1-OTOMOTOPL/image;s=640x480",
   "sellerType": "business",
-  "sellerId": "15311955",
-  "sellerName": "Gruchała",
-  "sellerWebsite": null,
-  "createdAt": "2026-11-17T21:15:22Z",
-  "shortDescription": "MAN TGS 18.360 / HYDRODRIVE 4x4 / Śmieciarka Faun Dwuosiowa",
-  "categoryId": 91,
+  "sellerId": "14943165",
+  "sellerName": "MZ-AUTO",
+  "sellerWebsite": "https://MZ-AUTO.otomoto.pl",
+  "createdAt": "2026-12-01T18:54:29Z",
+  "shortDescription": "Klimatyzacja",
+  "categoryId": 147,
   "categoryCode": "ciezarowe",
   "categoryName": "Ciężarowe",
   "breadcrumbs": [
     "Ciężarowe",
     "MAN",
-    "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN"
+    "TGL 12.220"
   ],
   "breadcrumbUrls": [
     "https://www.otomoto.pl/ciezarowe",
     "https://www.otomoto.pl/ciezarowe/man",
-    "https://www.otomoto.pl/ciezarowe/man/TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN"
+    "https://www.otomoto.pl/ciezarowe/man/TGL 12.220"
   ],
   "invoiceIssued": true,
   "vatIncluded": true,
   "promotionServices": [
     "topads",
-    "bump_up",
-    "export_olx"
+    "ad_homepage",
+    "export_olx",
+    "bump_up"
   ],
   "promoted": true,
-  "sellerUuid": "9882e81a-4620-434e-89e3-c90d9ade7d64",
+  "packages": [
+    "Pro Plus"
+  ],
+  "sellerUuid": "505a76a9-24c8-4a8e-a9b8-a03e3e981134",
   "mainFeatures": [
-    "2011",
-    "147613 km",
-    "10518 cm3",
+    "2017",
+    "474488 km",
+    "4580 cm3",
     "Diesel"
   ],
   "attributes": {
@@ -461,33 +477,33 @@ Real rows from a recent run: [`sample.json`](sample.json) · [`sample.csv`](samp
       "label": "Diesel"
     },
     "mileage": {
-      "value": "147613",
-      "label": "147613 km"
+      "value": "474488",
+      "label": "474488 km"
     },
     "engine_capacity": {
-      "value": "10518",
-      "label": "10518 cm3"
+      "value": "4580",
+      "label": "4580 cm3"
     },
     "engine_power": {
-      "value": "360",
-      "label": "360 KM"
+      "value": "220",
+      "label": "220 KM"
     },
     "model": {
-      "value": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN",
-      "label": "TGS 18.360 HYDRODRIVE 4x4 ŚMIECIARKA FAUN"
+      "value": "TGL 12.220",
+      "label": "TGL 12.220"
     },
     "year": {
-      "value": "2011",
-      "label": "2011"
+      "value": "2017",
+      "label": "2017"
     }
   },
   "sourceUrl": "https://www.otomoto.pl/ciezarowe/man",
   "pageIndex": 1,
-  "scrapedAt": "2026-12-03T01:09:26Z",
-  "daysListed": 15,
-  "firstSeen": "2026-11-17T22:00:05Z",
-  "daysTracked": 15,
-  "previousPrice": 102582,
+  "scrapedAt": "2026-12-03T19:06:39Z",
+  "daysListed": 2,
+  "firstSeen": "2026-12-03T00:20:19Z",
+  "daysTracked": 0,
+  "previousPrice": 95325,
   "priceChange": 0,
   "priceChangePct": 0,
   "firstSeenAt": "2026-12-03T00:20:19Z",
